@@ -1,0 +1,32 @@
+name: Update 42 Roadmap
+
+on:
+  schedule:
+    # Exécution automatique tous les jours à 06:00 UTC
+    - cron: '0 6 * * *'
+  # Permet également de déclencher la mise à jour manuellement depuis l'onglet Actions
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-roadmap:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install dependencies
+        run: pip install requests
+
+      - name: Run update script
+        env:
+          CODE42_TOKEN: ${{ secrets.CODE42_TOKEN }}
+        run: |
+          python update_roadmap.py -o README.md --commit --push
