@@ -11,9 +11,9 @@
 
 
 [![Campus](https://img.shields.io/badge/Campus-Marseille-00BABC?style=flat-square&logo=42&logoColor=white)](https://42.fr)
-[![Level](https://img.shields.io/badge/Level-3.77-blue?style=flat-square)](https://code.42.tech)
-[![Progress](https://img.shields.io/badge/Progress-6%20%2F%2028%20completed-success?style=flat-square)](https://code.42.tech)
-[![In Progress](https://img.shields.io/badge/In%20Progress-4%20projects-orange?style=flat-square)](https://code.42.tech)
+[![Level](https://img.shields.io/badge/Level-4.51-blue?style=flat-square)](https://code.42.tech)
+[![Progress](https://img.shields.io/badge/Progress-7%20%2F%2028%20completed-success?style=flat-square)](https://code.42.tech)
+[![In Progress](https://img.shields.io/badge/In%20Progress-3%20projects-orange?style=flat-square)](https://code.42.tech)
 
 ---
 
@@ -31,13 +31,13 @@
 
 ---
 
-### 🌐 Module: Systems And Networks Administration `[IN PROGRESS]`
+### 🌐 Module: Systems And Networks Administration `[LOCKED]`
 
 > *In the Administration System module, you will step into the role of a system administrator, learning to build, secure, and manage server infrastructure from scratch. You will master virtualization, networking fundamentals, and modern containerization technologies, gaining the power to deploy and orchestrate complex multi-service applications. By the end, you will possess the skills to manage modern infrastructure with confidence and efficiency.*
 
 | Project | Layer | Status | Started | Completed | Details |
 | :--- | :---: | :---: | :---: | :---: | :--- |
-| **Common Core - Born2beRoot** | Layer 1 | 🔄 In Progress | 24/11/2026 | — | Under evaluation (1/3 review done) |
+| **Common Core - Born2beRoot** | Layer 1 | ✅ Completed | 24/11/2026 | 30/11/2026 | 3 reviews passed |
 | **Common Core - Net_Practice** | Layer 2 | 🔄 In Progress | 27/11/2026 | — | In development |
 | **Common Core - Inception** | Layer 3 | 🔒 Locked | — | — | Requires *Net_Practice* |
 | **Exam - Systems And Networks Administration** | Final | 🔒 Locked | — | — | Module completion exam |
