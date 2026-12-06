@@ -25,6 +25,11 @@ jobs:
       - name: Install dependencies
         run: pip install requests
 
+      - name: Configure Git identity
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
       - name: Run update script
         env:
           CODE42_TOKEN: ${{ secrets.CODE42_TOKEN }}
