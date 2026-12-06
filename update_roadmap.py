@@ -245,10 +245,11 @@ def generate_roadmap(token: str) -> str:
             f"| Project | Status | Started | Completed | Details |\n| :--- | :---: | :---: | :---: | :--- |"
         )
 
-        mod_block = f"### {emoji} Module: {mname} `{badge_status}`\n\n"
+        details_tag = "<details open>" if badge_status == "[IN PROGRESS]" else "<details>"
+        mod_block = f"{details_tag}\n<summary><b>{emoji} Module: {mname}</b> <code>{badge_status}</code></summary>\n\n"
         if abstract:
             mod_block += f"> *{abstract}*\n\n"
-        mod_block += header_table + "\n" + "\n".join(rows) + "\n"
+        mod_block += header_table + "\n" + "\n".join(rows) + "\n\n</details>\n"
         module_sections.append(mod_block)
 
     # Markdown assembly
@@ -296,7 +297,22 @@ def main():
             re.DOTALL,
         )
         if rootme_match:
-            md_content = md_content.rstrip() + "\n\n" + rootme_match.group(0) + "\n"
+            marker = "## 🚀 42 Common Core — Roadmap & Progression"
+            target = "---\n\n" + marker
+            if target in md_content:
+                md_content = md_content.replace(
+                    target,
+                    rootme_match.group(0) + "\n\n---\n\n" + marker,
+                    1,
+                )
+            elif marker in md_content:
+                md_content = md_content.replace(
+                    marker,
+                    rootme_match.group(0) + "\n\n---\n\n" + marker,
+                    1,
+                )
+            else:
+                md_content = md_content.rstrip() + "\n\n" + rootme_match.group(0) + "\n"
 
     with open(output_path, "w", encoding="utf-8") as f:
         f.write(md_content)
