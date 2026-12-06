@@ -57,7 +57,7 @@ def format_rootme_section(data: Dict[str, Any], author_id: str) -> str:
     ]
 
     if isinstance(validations, list) and validations:
-        recent = validations[-5:][::-1]
+        recent = validations[-3:][::-1]
         lines.append("| Challenge | Rubrique | Date |")
         lines.append("| :--- | :--- | :---: |")
         for item in recent:
@@ -91,8 +91,19 @@ def update_readme_section(readme_path: str, section_md: str) -> None:
     if pattern.search(content):
         new_content = pattern.sub(section_md, content, count=1)
     else:
-        sep = "\n\n" if content and not content.endswith("\n\n") else ""
-        new_content = content.rstrip() + sep + section_md + "\n"
+        marker = "## 🚀 42 Common Core — Roadmap & Progression"
+        target = "---\n\n" + marker
+        if target in content:
+            new_content = content.replace(
+                target, section_md + "\n\n---\n\n" + marker, 1
+            )
+        elif marker in content:
+            new_content = content.replace(
+                marker, section_md + "\n\n---\n\n" + marker, 1
+            )
+        else:
+            sep = "\n\n" if content and not content.endswith("\n\n") else ""
+            new_content = content.rstrip() + sep + section_md + "\n"
 
     with open(readme_path, "w", encoding="utf-8") as f:
         f.write(new_content)

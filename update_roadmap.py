@@ -259,7 +259,8 @@ def generate_roadmap(token: str) -> str:
         "[![Discord](https://img.shields.io/badge/Discord-ma.tc.ha-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/users/885564866813906956)\n"
         "[![Slack](https://img.shields.io/badge/Slack-mchambon-4A154B?style=for-the-badge&logo=slack&logoColor=white)](https://42born2code.slack.com/team/U0CJ1EL91T2)\n"
         "[![Matrix](https://img.shields.io/badge/Matrix-@ma--tcha:matrix.org-000000?style=for-the-badge&logo=matrix&logoColor=white)](https://matrix.to/#/@ma-tcha:matrix.org)\n"
-        "[![Root-Me](https://img.shields.io/badge/Root--Me-ma__tcha%20(1162112)-16A085?style=for-the-badge&logo=rootme&logoColor=white)](https://www.root-me.org/ma_tcha-1162112)\n\n---"
+        "[![Root-Me](https://img.shields.io/badge/Root--Me-ma__tcha%20(1162112)-16A085?style=for-the-badge&logo=rootme&logoColor=white)](https://www.root-me.org/ma_tcha-1162112)\n"
+        "[![Hackropole](https://img.shields.io/badge/Hackropole-FCSC-0F172A?style=for-the-badge)](https://hackropole.fr/fr)\n\n---"
     )
     output.append("## 🚀 42 Common Core — Roadmap & Progression\n")
     output.append(
@@ -296,23 +297,32 @@ def main():
             existing_content,
             re.DOTALL,
         )
-        if rootme_match:
+        hackropole_match = re.search(
+            r"<!-- HACKROPOLE:START -->.*?<!-- HACKROPOLE:END -->",
+            existing_content,
+            re.DOTALL,
+        )
+        extra_blocks = [
+            m.group(0) for m in (rootme_match, hackropole_match) if m
+        ]
+        if extra_blocks:
+            joined_blocks = "\n\n".join(extra_blocks)
             marker = "## 🚀 42 Common Core — Roadmap & Progression"
             target = "---\n\n" + marker
             if target in md_content:
                 md_content = md_content.replace(
                     target,
-                    rootme_match.group(0) + "\n\n---\n\n" + marker,
+                    joined_blocks + "\n\n---\n\n" + marker,
                     1,
                 )
             elif marker in md_content:
                 md_content = md_content.replace(
                     marker,
-                    rootme_match.group(0) + "\n\n---\n\n" + marker,
+                    joined_blocks + "\n\n---\n\n" + marker,
                     1,
                 )
             else:
-                md_content = md_content.rstrip() + "\n\n" + rootme_match.group(0) + "\n"
+                md_content = md_content.rstrip() + "\n\n" + joined_blocks + "\n"
 
     with open(output_path, "w", encoding="utf-8") as f:
         f.write(md_content)

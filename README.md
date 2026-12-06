@@ -6,6 +6,7 @@
 [![Slack](https://img.shields.io/badge/Slack-mchambon-4A154B?style=for-the-badge&logo=slack&logoColor=white)](https://42born2code.slack.com/team/U0CJ1EL91T2)
 [![Matrix](https://img.shields.io/badge/Matrix-@ma--tcha:matrix.org-000000?style=for-the-badge&logo=matrix&logoColor=white)](https://matrix.to/#/@ma-tcha:matrix.org)
 [![Root-Me](https://img.shields.io/badge/Root--Me-ma__tcha%20(1162112)-16A085?style=for-the-badge&logo=rootme&logoColor=white)](https://www.root-me.org/ma_tcha-1162112)
+[![Hackropole](https://img.shields.io/badge/Hackropole-FCSC-0F172A?style=for-the-badge)](https://hackropole.fr/fr)
 
 <!-- ROOTME:START -->
 ---
@@ -14,9 +15,20 @@
 
 [![Root-Me](https://img.shields.io/badge/Handle-ma__tcha-16A085?style=flat-square&logo=rootme&logoColor=white)](https://www.root-me.org/ma_tcha-1162112) ![Score](https://img.shields.io/badge/Score-0%20pts-blue?style=flat-square) ![Rank](https://img.shields.io/badge/Rank-%23—-orange?style=flat-square) ![Solved](https://img.shields.io/badge/Challenges-0%20solved-success?style=flat-square)
 
-*En attente de la première exécution de la GitHub Action Root-Me.*
 
 <!-- ROOTME:END -->
+
+<!-- HACKROPOLE:START -->
+---
+
+## 🚩 Hackropole — Challenges appréciés
+
+[![Hackropole](https://img.shields.io/badge/Platform-Hackropole%20(FCSC)-0F172A?style=flat-square)](https://hackropole.fr/fr)
+
+- **Hardware** — [FCSC 2024 - PewPew](https://hackropole.fr/fr/challenges/hardware/fcsc2024-hardware-pewpew/)
+- **Hardware** — [FCSC 2026 - Transport Me Too](https://hackropole.fr/fr/challenges/hardware/fcsc2026-hardware-transport-me-too/)
+
+<!-- HACKROPOLE:END -->
 
 ---
 
@@ -47,8 +59,8 @@
 
 ---
 
-<details>
-<summary><b>🌐 Module: Systems And Networks Administration</b> <code>[LOCKED]</code></summary>
+<details open>
+<summary><b>🌐 Module: Systems And Networks Administration</b> <code>[IN PROGRESS]</code></summary>
 
 > *In the Administration System module, you will step into the role of a system administrator, learning to build, secure, and manage server infrastructure from scratch. You will master virtualization, networking fundamentals, and modern containerization technologies, gaining the power to deploy and orchestrate complex multi-service applications. By the end, you will possess the skills to manage modern infrastructure with confidence and efficiency.*
 
