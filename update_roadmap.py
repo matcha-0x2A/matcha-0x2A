@@ -256,7 +256,9 @@ def generate_roadmap(token: str) -> str:
     output.append("### Matcha\n\n---")
     output.append(
         "[![Discord](https://img.shields.io/badge/Discord-ma.tc.ha-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/users/885564866813906956)\n"
-        "[![Slack](https://img.shields.io/badge/Slack-mchambon-4A154B?style=for-the-badge&logo=slack&logoColor=white)](https://42born2code.slack.com/team/U0CJ1EL91T2)\n\n---"
+        "[![Slack](https://img.shields.io/badge/Slack-mchambon-4A154B?style=for-the-badge&logo=slack&logoColor=white)](https://42born2code.slack.com/team/U0CJ1EL91T2)\n"
+        "[![Matrix](https://img.shields.io/badge/Matrix-@ma--tcha:matrix.org-000000?style=for-the-badge&logo=matrix&logoColor=white)](https://matrix.to/#/@ma-tcha:matrix.org)\n"
+        "[![Root-Me](https://img.shields.io/badge/Root--Me-ma__tcha%20(1162112)-16A085?style=for-the-badge&logo=rootme&logoColor=white)](https://www.root-me.org/ma_tcha-1162112)\n\n---"
     )
     output.append("## 🚀 42 Common Core — Roadmap & Progression\n")
     output.append(
@@ -284,6 +286,18 @@ def main():
     md_content = generate_roadmap(token)
 
     output_path = os.path.abspath(args.output)
+    if os.path.exists(output_path):
+        with open(output_path, "r", encoding="utf-8") as f:
+            existing_content = f.read()
+        import re
+        rootme_match = re.search(
+            r"<!-- ROOTME:START -->.*?<!-- ROOTME:END -->",
+            existing_content,
+            re.DOTALL,
+        )
+        if rootme_match:
+            md_content = md_content.rstrip() + "\n\n" + rootme_match.group(0) + "\n"
+
     with open(output_path, "w", encoding="utf-8") as f:
         f.write(md_content)
 
