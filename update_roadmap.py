@@ -169,6 +169,7 @@ def generate_roadmap(token: str) -> str:
 
         rows = []
         has_layers = len(mdata.get("projectLayers", [])) > 1
+        mod_has_in_progress = False
 
         for p in projects:
             total_projects += 1
@@ -197,6 +198,7 @@ def generate_roadmap(token: str) -> str:
                     detail = "Evaluation passed"
             elif pstatus_raw in ("inProgress", "noOngoingAttempt") and (started_iso or p.get("available") and pstatus_raw == "inProgress"):
                 total_in_progress += 1
+                mod_has_in_progress = True
                 stat_badge = "🔄 In Progress"
                 end_date = "—"
                 if last.get("status") == "UNDER_EVALUATION":
@@ -245,7 +247,8 @@ def generate_roadmap(token: str) -> str:
             f"| Project | Status | Started | Completed | Details |\n| :--- | :---: | :---: | :---: | :--- |"
         )
 
-        details_tag = "<details open>" if badge_status == "[IN PROGRESS]" else "<details>"
+        is_open = badge_status == "[IN PROGRESS]" or mod_has_in_progress
+        details_tag = "<details open>" if is_open else "<details>"
         mod_block = f"{details_tag}\n<summary><b>{emoji} Module: {mname}</b> <code>{badge_status}</code></summary>\n\n"
         if abstract:
             mod_block += f"> *{abstract}*\n\n"
