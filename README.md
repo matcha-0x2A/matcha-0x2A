@@ -40,9 +40,8 @@
 
 
 [![Campus](https://img.shields.io/badge/Campus-Marseille-00BABC?style=flat-square&logo=42&logoColor=white)](https://42.fr)
-[![Level](https://img.shields.io/badge/Level-4.51-blue?style=flat-square)](https://code.42.tech)
-[![Progress](https://img.shields.io/badge/Progress-7%20%2F%2028%20completed-success?style=flat-square)](https://code.42.tech)
-[![In Progress](https://img.shields.io/badge/In%20Progress-3%20projects-orange?style=flat-square)](https://code.42.tech)
+[![Level](https://img.shields.io/badge/Milestone-4-blue?style=flat-square)](https://code.42.tech)
+[![Progress](https://img.shields.io/badge/Progress-8%20%2F%2028%20completed-success?style=flat-square)](https://code.42.tech)
 
 ---
 
@@ -71,7 +70,7 @@
 | Project | Layer | Status | 
 | :--- | :---: | :---: | :---: | :---: | :--- |
 | **Common Core - Born2beRoot** | Layer 1 | ✅ Completed | 
-| **Common Core - Net_Practice** | Layer 2 | 🔄 In Progress | 
+| **Common Core - Net_Practice** | Layer 2 | ✅ Completed | 
 | **Common Core - Inception** | Layer 3 | 🔄 In Progress |
 | **Exam - Systems And Networks Administration** | Final | 🔒 Locked |
 
@@ -161,3 +160,15 @@
 
 </details>
 
+---
+
+<details>
+<summary><b>🚀 Module: Introduction to Professional Experiences</b> <code>[LOCKED]</code></summary>
+
+> *In the Introduction to Professional Experiences module, you will prepare your first entry into the labour market by developing the skills needed to secure a first professional role. You will choose a job offer, write your own resume to answer it, publish a matching public professional profile, and defend both in an interview-like discussion with an evaluator who plays the recruiter. By the end, you will be able to present yourself and your work clearly to a future employer.*
+
+| Project | Status | 
+| :--- | :---: | :---: | :---: | :--- |
+| **Common Core - Ft_resume** | 🔒 Locked |
+
+</details>
