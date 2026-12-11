@@ -56,13 +56,20 @@ def format_rootme_section(data: Dict[str, Any], author_id: str) -> str:
         "",
     ]
 
-    if isinstance(validations, list) and validations:
-        recent = validations[-3:][::-1]
+    valid_items = (
+        [item for item in validations if isinstance(item, dict)]
+        if isinstance(validations, list)
+        else []
+    )
+    if valid_items:
+        recent = sorted(
+            valid_items,
+            key=lambda item: str(item.get("date") or ""),
+            reverse=True,
+        )[:3]
         lines.append("| Challenge | Rubrique | Date |")
         lines.append("| :--- | :--- | :---: |")
         for item in recent:
-            if not isinstance(item, dict):
-                continue
             titre = str(item.get("titre", "—"))
             rubrique = str(item.get("rubrique", "—"))
             date_str = str(item.get("date", "—"))[:10]

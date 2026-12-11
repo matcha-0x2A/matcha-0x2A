@@ -11,7 +11,7 @@
 <!-- ROOTME:START -->
 ---
 
-## 🛡️ Root-Me — Progression
+## Root-Me — Progression
 
 [![Root-Me](https://img.shields.io/badge/Handle-matcha-0x2a-16A085?style=flat-square&logo=rootme&logoColor=white)](https://www.root-me.org/matcha-0x2a-1162112) ![Score](https://img.shields.io/badge/Score-145%20pts-blue?style=flat-square) ![Rank](https://img.shields.io/badge/Rank-%23104616-orange?style=flat-square) ![Solved](https://img.shields.io/badge/Challenges-18%20solved-success?style=flat-square)
 
@@ -89,6 +89,12 @@
 | **Common core - Growing Code** | Layer 1 | ✅ Completed | 
 | **Common core - CodeCultivation** | Layer 2 | 🔄 In Progress | 
 | **Common core - Garden Guardian** | Layer 3 | 🔄 In Progress | 
+
+<details>
+<summary><b>🐍 Module: Object Oriented Programming</b> <code>[LOCKED AREA]</code></summary> 
+
+| Project | Layer | Status | 
+| :--- | :---: | :---: |
 | **Common core - Data Archivist** | Layer 4 | 🔒 Locked |
 | **Common core - Data Quest** | Layer 4 | 🔒 Locked | 
 | **Common core - Code Nexus** | Layer 4 | 🔒 Locked | 
@@ -100,6 +106,8 @@
 | **Common core - A_maze_ing** | Layer 6 | 🔒 Locked | 
 | **Common core - Pacman** | Layer 7 | 🔒 Locked |
 | **Exam - Object Oriented Programming** | Final | 🔒 Locked | 
+
+</details>
 
 </details>
 
