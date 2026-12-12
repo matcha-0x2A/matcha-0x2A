@@ -11,15 +11,15 @@
 <!-- ROOTME:START -->
 ---
 
-## Root-Me — Progression
+## 🛡️ Root-Me — Progression
 
-[![Root-Me](https://img.shields.io/badge/Handle-matcha-0x2a-16A085?style=flat-square&logo=rootme&logoColor=white)](https://www.root-me.org/matcha-0x2a-1162112) ![Score](https://img.shields.io/badge/Score-145%20pts-blue?style=flat-square) ![Rank](https://img.shields.io/badge/Rank-%23104616-orange?style=flat-square) ![Solved](https://img.shields.io/badge/Challenges-18%20solved-success?style=flat-square)
+[![Root-Me](https://img.shields.io/badge/Handle-matcha-0x2a-16A085?style=flat-square&logo=rootme&logoColor=white)](https://www.root-me.org/matcha-0x2a-1162112) ![Score](https://img.shields.io/badge/Score-145%20pts-blue?style=flat-square) ![Rank](https://img.shields.io/badge/Rank-%23104652-orange?style=flat-square) ![Solved](https://img.shields.io/badge/Challenges-18%20solved-success?style=flat-square)
 
 | Challenge | Rubrique | Date |
 | :--- | :--- | :---: |
-| **Bash - System 1** | — | 2026-12-06 |
-| **Bash - System 2** | — | 2026-12-06 |
-| **Bash - unquoted expression injection** | — | 2026-12-07 |
+| **Javascript - Native code** | — | 2026-12-08 |
+| **Javascript - Obfuscation 2** | — | 2026-12-08 |
+| **Javascript - Obfuscation 1** | — | 2026-12-08 |
 
 <!-- ROOTME:END -->
 
