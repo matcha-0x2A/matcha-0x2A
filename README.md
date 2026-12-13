@@ -73,7 +73,7 @@
 | **Common Core - Born2beRoot** | Layer 1 | ✅ Completed | 
 | **Common Core - Net_Practice** | Layer 2 | ✅ Completed | 
 | **Common Core - Inception** | Layer 3 | 🔄 In Progress | 
-| **Exam - Basic Python Algorithms** | Final | 🔄 Comming soon | 
+| **Exam - Basic Python Algorithms** | Final | 🔄 Coming soon | 
 
 </details>
 
