@@ -51,7 +51,7 @@
 
 [![Campus](https://img.shields.io/badge/Campus-Marseille-00BABC?style=flat-square&logo=42&logoColor=white)](https://42.fr)
 [![Level](https://img.shields.io/badge/Milestone-4-blue?style=flat-square)](https://code.42.tech)
-[![Progress](https://img.shields.io/badge/Progress-9%20%2F%2028%20completed-success?style=flat-square)](https://code.42.tech)
+[![Progress](https://img.shields.io/badge/Progress-11%20%2F%2028%20completed-success?style=flat-square)](https://code.42.tech)
 
 ---
 
@@ -70,8 +70,6 @@
 
 </details>
 
----
-
 <details>
 <summary><b>🌐 Module: Systems And Networks Administration</b> <code>[Exam - Basic Python Algorithms - Coming soon]</code></summary>
 
@@ -86,8 +84,6 @@
 
 </details>
 
----
-
 <details open>
 <summary><b>🐍 Module: Object Oriented Programming</b> <code>[IN PROGRESS]</code></summary>
 
@@ -96,18 +92,19 @@
 | Project | Layer | Status | 
 | :--- | :---: | :---: |
 | **Common core - Growing Code** | Layer 1 | ✅ Completed | 
-| **Common core - CodeCultivation** | Layer 2 | 🔄 In Progress | 
-| **Common core - Garden Guardian** | Layer 3 | 🔄 In Progress | 
+| **Common core - CodeCultivation** | Layer 2 | ✅ Completed | 
+| **Common core - Garden Guardian** | Layer 3 | ✅ Completed | 
+| **Common core - Data Archivist** | Layer 4 | 🔄 Unlocked |
+| **Common core - Data Quest** | Layer 4 | 🔄 Unlocked |
+| **Common core - Code Nexus** | Layer 4 | 🔄 Unlocked |
+| **Common core - The Codex** | Layer 4 | 🔄 Unlocked |
 
 <details>
 <summary><b>🐍 Module: Object Oriented Programming</b> <code>[LOCKED AREA]</code></summary> 
 
 | Project | Layer | Status | 
 | :--- | :---: | :---: |
-| **Common core - Data Archivist** | Layer 4 | 🔒 Locked |
-| **Common core - Data Quest** | Layer 4 | 🔒 Locked | 
-| **Common core - Code Nexus** | Layer 4 | 🔒 Locked | 
-| **Common core - The Codex** | Layer 4 | 🔒 Locked | 
+
 | **Common core - DataDeck** | Layer 5 | 🔒 Locked | 
 | **Common core - FuncMage** | Layer 5 | 🔒 Locked |
 | **Common core - The Matrix** | Layer 5 | 🔒 Locked | 
@@ -120,10 +117,8 @@
 
 </details>
 
----
-
 <details>
-<summary><b>🧮 Module: Algorithmics</b> <code>[LOCKED]</code></summary>
+<summary><b>🧮 Module: Algorithmics</b> <code>[PARTIAL LOCKED]</code></summary>
 
 > *In the Algorithmics module, you will develop the mindset of a problem solver, learning to design elegant algorithms that balance efficiency with resource constraints. You will explore optimization strategies, graph traversal, multi-agent pathfinding, and system simulation, mastering the art of analyzing complexity and choosing the right approach for each challenge. By the end, you will tackle computational problems with confidence and creativity.*
 
@@ -134,8 +129,6 @@
 | **Exam - Algorithmics** | Final | 🔒 Locked |
 
 </details>
-
----
 
 <details>
 <summary><b>🤖 Module: Artificial intelligence</b> <code>[LOCKED]</code></summary>
@@ -150,8 +143,6 @@
 
 </details>
 
----
-
 <details>
 <summary><b>⚡ Module: System and Network Programing</b> <code>[LOCKED]</code></summary>
 
@@ -165,8 +156,6 @@
 
 </details>
 
----
-
 <details>
 <summary><b>🚀 Module: Web Programming</b> <code>[LOCKED]</code></summary>
 
@@ -177,8 +166,6 @@
 | **Common Core - Ft_transcendance** | 🔒 Locked |
 
 </details>
-
----
 
 <details>
 <summary><b>🚀 Module: Introduction to Professional Experiences</b> <code>[LOCKED]</code></summary>
