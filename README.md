@@ -1,4 +1,11 @@
-### Matcha
+### matcha
+
+---
+
+
+[![common-core-tests](https://img.shields.io/badge/common--core--tests-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/matcha-0x2A/common-core-tests)
+[![toolbox](https://img.shields.io/badge/toolbox-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/matcha-0x2A/toolbox)
+[![ai-notes](https://img.shields.io/badge/ai--notes-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/matcha-0x2A/ai-notes)
 
 ---
 
@@ -8,12 +15,14 @@
 [![Root-Me](https://img.shields.io/badge/Root--Me-ma__tcha%20(1162112)-16A085?style=for-the-badge&logo=rootme&logoColor=white)](https://www.root-me.org/ma_tcha-1162112)
 [![Hackropole](https://img.shields.io/badge/Hackropole-...-0F172A?style=for-the-badge)](https://hackropole.fr/fr)
 
+
+
 <!-- ROOTME:START -->
 ---
 
-## 🛡️ Root-Me — Progression
+## Root-Me - Progression
 
-[![Root-Me](https://img.shields.io/badge/Handle-matcha-0x2a-16A085?style=flat-square&logo=rootme&logoColor=white)](https://www.root-me.org/matcha-0x2a-1162112) ![Score](https://img.shields.io/badge/Score-145%20pts-blue?style=flat-square) ![Rank](https://img.shields.io/badge/Rank-%23104719-orange?style=flat-square) ![Solved](https://img.shields.io/badge/Challenges-18%20solved-success?style=flat-square)
+[![Score](https://img.shields.io/badge/Score-145%20pts-blue?style=flat-square) ![Rank](https://img.shields.io/badge/Rank-%23104719-orange?style=flat-square) ![Solved](https://img.shields.io/badge/Challenges-18%20solved-success?style=flat-square)
 
 | Challenge | Rubrique | Date |
 | :--- | :--- | :---: |
@@ -26,7 +35,7 @@
 <!-- HACKROPOLE:START -->
 ---
 
-## Hackropole — Challenges appréciés
+## Hackropole - Challenges appréciés
 
 [![Hackropole](https://img.shields.io/badge/Platform-Hackropole%20(FCSC)-0F172A?style=flat-square)](https://hackropole.fr/fr)
 
@@ -37,7 +46,7 @@
 
 ---
 
-## 42 Common Core — Progression
+## 42 Common Core - Progression
 
 
 [![Campus](https://img.shields.io/badge/Campus-Marseille-00BABC?style=flat-square&logo=42&logoColor=white)](https://42.fr)
@@ -63,8 +72,8 @@
 
 ---
 
-<details open>
-<summary><b>🌐 Module: Systems And Networks Administration</b> <code>[IN PROGRESS]</code></summary>
+<details>
+<summary><b>🌐 Module: Systems And Networks Administration</b> <code>[Exam - Basic Python Algorithms - Coming soon]</code></summary>
 
 > *In the Administration System module, you will step into the role of a system administrator, learning to build, secure, and manage server infrastructure from scratch. You will master virtualization, networking fundamentals, and modern containerization technologies, gaining the power to deploy and orchestrate complex multi-service applications. By the end, you will possess the skills to manage modern infrastructure with confidence and efficiency.*
 
@@ -72,7 +81,7 @@
 | :--- | :---: | :---: |
 | **Common Core - Born2beRoot** | Layer 1 | ✅ Completed | 
 | **Common Core - Net_Practice** | Layer 2 | ✅ Completed | 
-| **Common Core - Inception** | Layer 3 | 🔄 In Progress | 
+| **Common Core - Inception** | Layer 3 | ✅ Completed |
 | **Exam - Basic Python Algorithms** | Final | 🔄 Coming soon | 
 
 </details>
