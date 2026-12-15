@@ -1,7 +1,3 @@
-### matcha
-
----
-
 [![Discord](https://img.shields.io/badge/Discord-ma.tc.ha-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/users/885564866813906956)
 [![Slack](https://img.shields.io/badge/Slack-...-4A154B?style=for-the-badge&logo=slack&logoColor=white)](https://42born2code.slack.com/team/U0CJ1EL91T2)
 [![Matrix](https://img.shields.io/badge/Matrix-@ma--tcha:matrix.org-000000?style=for-the-badge&logo=matrix&logoColor=white)](https://matrix.to/#/@ma-tcha:matrix.org)
@@ -9,7 +5,7 @@
 
 
 <!-- ROOTME:START -->
----
+
 
 ## Root-Me
 
@@ -24,7 +20,7 @@
 <!-- ROOTME:END -->
 
 <!-- CTF:START -->
----
+
 
 ## CTF - Favorites
 
@@ -35,7 +31,6 @@
 
 <!-- CTF:END -->
 
----
 
 ## 42 Common Core
 
@@ -48,7 +43,6 @@
 - **Current Projects** *(Layer 4 - Unlocked)*: `Data Archivist` · `Data Quest` · `Code Nexus` · `The Codex`
 - **Upcoming Exam**: `Exam - Basic Python Algorithms` *(Systems And Networks Administration - Coming soon)*
 
----
 
 ## Tech Lore & Anecdotes
 
