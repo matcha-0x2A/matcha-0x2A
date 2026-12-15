@@ -66,7 +66,7 @@ def format_rootme_section(data: Dict[str, Any], author_id: str) -> str:
             valid_items,
             key=lambda item: str(item.get("date") or ""),
             reverse=True,
-        )[:3]
+        )[:1]
         lines.append("| Challenge | Rubrique | Date |")
         lines.append("| :--- | :--- | :---: |")
         for item in recent:
