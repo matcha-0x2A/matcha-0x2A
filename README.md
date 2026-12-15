@@ -2,12 +2,6 @@
 
 ---
 
-[![common-core-tests](https://img.shields.io/badge/common--core--tests-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/matcha-0x2A/common-core-tests)
-[![toolbox](https://img.shields.io/badge/toolbox-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/matcha-0x2A/toolbox)
-[![ai-notes](https://img.shields.io/badge/ai--notes-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/matcha-0x2A/ai-notes)
-
----
-
 [![Discord](https://img.shields.io/badge/Discord-ma.tc.ha-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/users/885564866813906956)
 [![Slack](https://img.shields.io/badge/Slack-...-4A154B?style=for-the-badge&logo=slack&logoColor=white)](https://42born2code.slack.com/team/U0CJ1EL91T2)
 [![Matrix](https://img.shields.io/badge/Matrix-@ma--tcha:matrix.org-000000?style=for-the-badge&logo=matrix&logoColor=white)](https://matrix.to/#/@ma-tcha:matrix.org)
