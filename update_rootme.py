@@ -44,11 +44,9 @@ def format_rootme_section(data: Dict[str, Any], author_id: str) -> str:
         ROOTME_START,
         "---",
         "",
-        "## 🛡️ Root-Me — Progression",
+        "## Root-Me",
         "",
         (
-            f"[![Root-Me](https://img.shields.io/badge/Handle-{nom}-16A085?style=flat-square&logo=rootme&logoColor=white)]"
-            f"(https://www.root-me.org/{nom}-{author_id}) "
             f"![Score](https://img.shields.io/badge/Score-{score}%20pts-blue?style=flat-square) "
             f"![Rank](https://img.shields.io/badge/Rank-%23{position}-orange?style=flat-square) "
             f"![Solved](https://img.shields.io/badge/Challenges-{nb_solved}%20solved-success?style=flat-square)"
@@ -62,18 +60,13 @@ def format_rootme_section(data: Dict[str, Any], author_id: str) -> str:
         else []
     )
     if valid_items:
-        recent = sorted(
+        latest = max(
             valid_items,
             key=lambda item: str(item.get("date") or ""),
-            reverse=True,
-        )[:1]
-        lines.append("| Challenge | Rubrique | Date |")
-        lines.append("| :--- | :--- | :---: |")
-        for item in recent:
-            titre = str(item.get("titre", "—"))
-            rubrique = str(item.get("rubrique", "—"))
-            date_str = str(item.get("date", "—"))[:10]
-            lines.append(f"| **{titre}** | {rubrique} | {date_str} |")
+        )
+        titre = str(latest.get("titre", "-"))
+        date_str = str(latest.get("date", "-"))[:10]
+        lines.append(f"- **Last solved**: **{titre}** ({date_str})")
         lines.append("")
     else:
         lines.append("*Aucun challenge validé pour le moment — fresh start !*")
@@ -98,7 +91,7 @@ def update_readme_section(readme_path: str, section_md: str) -> None:
     if pattern.search(content):
         new_content = pattern.sub(section_md, content, count=1)
     else:
-        marker = "## 🚀 42 Common Core — Roadmap & Progression"
+        marker = "## 42 Common Core"
         target = "---\n\n" + marker
         if target in content:
             new_content = content.replace(
