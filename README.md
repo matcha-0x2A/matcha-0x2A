@@ -5,17 +5,13 @@
 
 
 <!-- ROOTME:START -->
-
+---
 
 ## Root-Me
 
-![Score](https://img.shields.io/badge/Score-145%20pts-blue?style=flat-square) ![Rank](https://img.shields.io/badge/Rank-%23104749-orange?style=flat-square) ![Solved](https://img.shields.io/badge/Challenges-18%20solved-success?style=flat-square)
+![Score](https://img.shields.io/badge/Score-145%20pts-blue?style=flat-square) ![Rank](https://img.shields.io/badge/Rank-%23104758-orange?style=flat-square) ![Solved](https://img.shields.io/badge/Challenges-18%20solved-success?style=flat-square)
 
-| Challenge | Rubrique | Date |
-| :--- | :--- | :---: |
-| **Javascript - Native code** | - | 2026-12-08 |
-| **Javascript - Obfuscation 2** | - | 2026-12-08 |
-| **Javascript - Obfuscation 1** | - | 2026-12-08 |
+- **Last solved**: **Javascript - Native code** (2026-12-08)
 
 <!-- ROOTME:END -->
 
