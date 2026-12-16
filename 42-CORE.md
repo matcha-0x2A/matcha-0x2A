@@ -3,8 +3,6 @@
 # 42 Common Core - Full Progression
 
 [![Campus](https://img.shields.io/badge/Campus-Marseille-00BABC?style=flat-square&logo=42&logoColor=white)](https://42.fr)
-[![Level](https://img.shields.io/badge/Milestone-4-blue?style=flat-square)](https://code.42.tech)
-[![Progress](https://img.shields.io/badge/Progress-11%20%2F%2028%20completed-success?style=flat-square)](https://code.42.tech)
 
 ---
 
@@ -24,7 +22,7 @@
 </details>
 
 <details>
-<summary><b>🌐 Module: Systems And Networks Administration</b> <code>[Exam - Basic Python Algorithms - Coming soon]</code></summary>
+<summary><b>🌐 Module: Systems And Networks Administration</b> <code>[COMPLETED]</code></summary>
 
 > *In the Administration System module, you will step into the role of a system administrator, learning to build, secure, and manage server infrastructure from scratch. You will master virtualization, networking fundamentals, and modern containerization technologies, gaining the power to deploy and orchestrate complex multi-service applications. By the end, you will possess the skills to manage modern infrastructure with confidence and efficiency.*
 
@@ -33,7 +31,7 @@
 | **Common Core - Born2beRoot** | Layer 1 | ✅ Completed | 
 | **Common Core - Net_Practice** | Layer 2 | ✅ Completed | 
 | **Common Core - Inception** | Layer 3 | ✅ Completed | 
-| **Exam - Basic Python Algorithms** | Final | 🔄 Coming soon | 
+| **Exam - Basic Python Algorithms** | Final | ✅ Completed |
 
 </details>
 
@@ -51,6 +49,7 @@
 | **Common core - Data Quest** | Layer 4 | 🔄 Unlocked |
 | **Common core - Code Nexus** | Layer 4 | 🔄 Unlocked |
 | **Common core - The Codex** | Layer 4 | 🔄 Unlocked |
+| **Exam - Object Oriented Programming** | Final | 🔄 Unlocked |
 
 <details>
 <summary><b>🐍 Module: Object Oriented Programming</b> <code>[LOCKED AREA]</code></summary> 
@@ -63,7 +62,7 @@
 | **Common core - Cosmic Data** | Layer 5 | 🔒 Locked | 
 | **Common core - A_maze_ing** | Layer 6 | 🔒 Locked | 
 | **Common core - Pacman** | Layer 7 | 🔒 Locked | 
-| **Exam - Object Oriented Programming** | Final | 🔒 Locked | 
+
 
 </details>
 
