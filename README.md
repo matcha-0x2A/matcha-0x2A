@@ -9,7 +9,7 @@
 
 ## Root-Me
 
-![Score](https://img.shields.io/badge/Score-145%20pts-blue?style=flat-square) ![Rank](https://img.shields.io/badge/Rank-%23104792-orange?style=flat-square) ![Solved](https://img.shields.io/badge/Challenges-18%20solved-success?style=flat-square)
+![Score](https://img.shields.io/badge/Score-145%20pts-blue?style=flat-square) ![Rank](https://img.shields.io/badge/Rank-%23104805-orange?style=flat-square) ![Solved](https://img.shields.io/badge/Challenges-18%20solved-success?style=flat-square)
 
 - **Last solved**: **Javascript - Native code** (2026-12-08)
 
