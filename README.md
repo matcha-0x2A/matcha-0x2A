@@ -17,7 +17,6 @@
 - **Upcoming Exam**: *none*
 
 <!-- ROOTME:START -->
----
 
 ## Root-Me
 

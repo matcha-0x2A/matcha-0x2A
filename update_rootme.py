@@ -42,7 +42,6 @@ def format_rootme_section(data: Dict[str, Any], author_id: str) -> str:
 
     lines: List[str] = [
         ROOTME_START,
-        "---",
         "",
         "## Root-Me",
         "",
