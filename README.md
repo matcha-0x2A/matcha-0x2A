@@ -4,6 +4,18 @@
 [![Root-Me](https://img.shields.io/badge/Root--Me-ma__tcha%20(1162112)-16A085?style=for-the-badge&logo=rootme&logoColor=white)](https://www.root-me.org/ma_tcha-1162112)
 
 
+
+## 42 Common Core
+
+[![Campus](https://img.shields.io/badge/Campus-Marseille-00BABC?style=flat-square&logo=42&logoColor=white)](https://42.fr)
+[![Level](https://img.shields.io/badge/Milestone-4-blue?style=flat-square)](https://code.42.tech)
+[![Progress](https://img.shields.io/badge/Progress-11%20%2F%2028%20completed-success?style=flat-square)](https://code.42.tech)
+[![Full Progression](https://img.shields.io/badge/Full%20Progression-%F0%9F%93%84%20See%20all%208%20modules-blue?style=flat-square)](./42-CORE.md)
+
+- **Current Module**: 🐍 Object Oriented Programming (`IN PROGRESS`)
+- **Current Projects** *(Layer 4 - Unlocked)*: `Data Archivist` · `Data Quest` · `Code Nexus` · `The Codex`
+- **Upcoming Exam**: *none*
+
 <!-- ROOTME:START -->
 ---
 
@@ -26,19 +38,6 @@
 - **Hardware** - [FCSC 2026 - Transport Me Too](https://hackropole.fr/fr/challenges/hardware/fcsc2026-hardware-transport-me-too/)
 
 <!-- CTF:END -->
-
-
-## 42 Common Core
-
-[![Campus](https://img.shields.io/badge/Campus-Marseille-00BABC?style=flat-square&logo=42&logoColor=white)](https://42.fr)
-[![Level](https://img.shields.io/badge/Milestone-4-blue?style=flat-square)](https://code.42.tech)
-[![Progress](https://img.shields.io/badge/Progress-11%20%2F%2028%20completed-success?style=flat-square)](https://code.42.tech)
-[![Full Progression](https://img.shields.io/badge/Full%20Progression-%F0%9F%93%84%20See%20all%208%20modules-blue?style=flat-square)](./42-CORE.md)
-
-- **Current Module**: 🐍 Object Oriented Programming (`IN PROGRESS`)
-- **Current Projects** *(Layer 4 - Unlocked)*: `Data Archivist` · `Data Quest` · `Code Nexus` · `The Codex`
-- **Upcoming Exam**: *none*
-
 
 ## Tech Lore & Anecdotes
 
