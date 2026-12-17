@@ -37,7 +37,7 @@
 
 - **Current Module**: 🐍 Object Oriented Programming (`IN PROGRESS`)
 - **Current Projects** *(Layer 4 - Unlocked)*: `Data Archivist` · `Data Quest` · `Code Nexus` · `The Codex`
-- **Upcoming Exam**: `Exam - Medium Python Algorithms` *(Object Oriented Programming)*
+- **Upcoming Exam**: *none*
 
 
 ## Tech Lore & Anecdotes

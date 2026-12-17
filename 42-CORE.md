@@ -49,7 +49,7 @@
 | **Common core - Data Quest** | Layer 4 | 🔄 Unlocked |
 | **Common core - Code Nexus** | Layer 4 | 🔄 Unlocked |
 | **Common core - The Codex** | Layer 4 | 🔄 Unlocked |
-| **Exam - Object Oriented Programming** | Final | 🔄 Unlocked |
+| **Exam - Object Oriented Programming** | Final | ✅ Completed |
 
 <details>
 <summary><b>🐍 Module: Object Oriented Programming</b> <code>[LOCKED AREA]</code></summary> 
