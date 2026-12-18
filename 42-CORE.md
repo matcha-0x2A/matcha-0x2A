@@ -45,26 +45,17 @@
 | **Common core - Growing Code** | Layer 1 | ✅ Completed | 
 | **Common core - CodeCultivation** | Layer 2 | ✅ Completed | 
 | **Common core - Garden Guardian** | Layer 3 | ✅ Completed | 
-| **Common core - Data Archivist** | Layer 4 | 🔄 Unlocked |
+| **Common core - Data Archivist** | Layer 4 | ✅ Completed | 
 | **Common core - Data Quest** | Layer 4 | 🔄 Unlocked |
 | **Common core - Code Nexus** | Layer 4 | 🔄 Unlocked |
 | **Common core - The Codex** | Layer 4 | 🔄 Unlocked |
-| **Exam - Object Oriented Programming** | Final | ✅ Completed |
-
-<details>
-<summary><b>🐍 Module: Object Oriented Programming</b> <code>[LOCKED AREA]</code></summary> 
-
-| Project | Layer | Status | 
-| :--- | :---: | :---: |
 | **Common core - DataDeck** | Layer 5 | 🔒 Locked | 
 | **Common core - FuncMage** | Layer 5 | 🔒 Locked | 
 | **Common core - The Matrix** | Layer 5 | 🔒 Locked | 
 | **Common core - Cosmic Data** | Layer 5 | 🔒 Locked | 
 | **Common core - A_maze_ing** | Layer 6 | 🔒 Locked | 
 | **Common core - Pacman** | Layer 7 | 🔒 Locked | 
-
-
-</details>
+| **Exam - Object Oriented Programming** | Final | ✅ Completed |
 
 </details>
 
