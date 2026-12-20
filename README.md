@@ -38,7 +38,7 @@ tuNW8Ao=
 
 </details>
 
-# Formations
+# Education & Training
 
 ## 42 Common Core
 
@@ -51,19 +51,15 @@ tuNW8Ao=
 - **Current Projects** *(Layer 4 - Unlocked)*: `Data Quest` · `Code Nexus` · `The Codex`
 - **Upcoming Exam**: *none*
 
-## MS Cyber
+## Academic Background
 
-ISEN, Pro Soutenance : RF Passive detection, coming soon 2nd trrimester
-
-## Cycle ing. 4 & 5y 
-
-ISEN; all in one year
-
-## MS Réseaux & Telecom
-
-## Maitrise Math & Info
-
-## DUT Info indus
+| Degree | Institution | Notes |
+| :--- | :--- | :--- |
+| **Specialized Master (MS) in Cybersecurity** | ISEN | Thesis defense: *RF Passive Detection* (Q2, upcoming) |
+| **Engineering Degree (Years 4 & 5)** | ISEN | Completed in 1 year (accelerated track) |
+| **Specialized Master (MS) in Networks & Telecom** | École des Transmissions (Cesson-Sévigné) | - |
+| **Master 1 (Maîtrise) in Mathematics & Computer Science** | Avignon University | - |
+| **DUT in Industrial Computer Science** | Valence University | - |
 
 
 <!-- ROOTME:START -->
