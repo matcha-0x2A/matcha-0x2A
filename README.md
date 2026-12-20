@@ -10,7 +10,7 @@
 
 - **Fingerprint**: `4790 DFB7 00B4 5C4B EEFE 462E 270E 5E66 0F38 0768`
 - **UID**: `matcha-0x2a <matcha-0x2a@offtheframe.art>`
-- **Public Key**: [gpg.asc](./gpg.asc) · [GitHub GPG](https://github.com/matcha-0x2A.gpg)
+- **Public Key**: [gpg.asc](./gpg.asc) · [GitHub GPG](https://github.com/matcha-0x2A.gpg) · [keys.openpgp.org](https://keys.openpgp.org/vks/v1/by-fingerprint/4790DFB700B45C4BEEFE462E270E5E660F380768)
 
 <details>
 <summary>🔑 <strong>Import & Public Key</strong></summary>
