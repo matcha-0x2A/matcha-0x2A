@@ -4,10 +4,12 @@
 [![Root-Me](https://img.shields.io/badge/Root--Me-ma__tcha%20(1162112)-16A085?style=for-the-badge&logo=rootme&logoColor=white)](https://www.root-me.org/ma_tcha-1162112)
 [![GitLab](https://img.shields.io/badge/GitLab-ma--tcha-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white)](https://gitlab.com/ma-tcha)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-ma--tcha-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ma-tcha/)
+[![Email](https://img.shields.io/badge/Email-matcha--0x2a%40offtheframe.art-10B981?style=for-the-badge)](mailto:matcha-0x2a@offtheframe.art)
 
 ## PGP / GPG
 
 - **Fingerprint**: `4790 DFB7 00B4 5C4B EEFE 462E 270E 5E66 0F38 0768`
+- **UID**: `matcha-0x2a <matcha-0x2a@offtheframe.art>`
 - **Public Key**: [gpg.asc](./gpg.asc) · [GitHub GPG](https://github.com/matcha-0x2A.gpg)
 
 <details>
