@@ -6,30 +6,6 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-ma--tcha-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ma-tcha/)
 [![Email](https://img.shields.io/badge/Email-matcha--0x2a%40offtheframe.art-10B981?style=for-the-badge)](mailto:matcha-0x2a@offtheframe.art)
 
-
-## 42 Common Core
-
-[![Campus](https://img.shields.io/badge/Campus-Marseille-00BABC?style=flat-square&logo=42&logoColor=white)](https://42.fr)
-[![Level](https://img.shields.io/badge/Milestone-4-blue?style=flat-square)](https://code.42.tech)
-[![Progress](https://img.shields.io/badge/Progress-12%20%2F%2028%20completed-success?style=flat-square)](https://code.42.tech)
-[![Full Progression](https://img.shields.io/badge/Full%20Progression-%F0%9F%93%84%20See%20all%208%20modules-blue?style=flat-square)](./42-CORE.md)
-
-- **Current Module**: 🐍 Object Oriented Programming (`IN PROGRESS`)
-- **Current Projects** *(Layer 4 - Unlocked)*: `Data Quest` · `Code Nexus` · `The Codex`
-- **Upcoming Exam**: *none*
-
-<!-- ROOTME:START -->
-
-## Root-Me
-
-![Score](https://img.shields.io/badge/Score-185%20pts-blue?style=flat-square) ![Rank](https://img.shields.io/badge/Rank-%2386354-orange?style=flat-square) ![Solved](https://img.shields.io/badge/Challenges-21%20solved-success?style=flat-square)
-
-- **Last solved**: **Points jaunes** (2026-12-19)
-
-<!-- ROOTME:END -->
-
-<!-- CTF:START -->
-
 ## PGP / GPG
 
 - **Fingerprint**: `4790 DFB7 00B4 5C4B EEFE 462E 270E 5E66 0F38 0768`
@@ -62,6 +38,48 @@ tuNW8Ao=
 
 </details>
 
+# Formations
+
+## 42 Common Core
+
+[![Campus](https://img.shields.io/badge/Campus-Marseille-00BABC?style=flat-square&logo=42&logoColor=white)](https://42.fr)
+[![Level](https://img.shields.io/badge/Milestone-4-blue?style=flat-square)](https://code.42.tech)
+[![Progress](https://img.shields.io/badge/Progress-12%20%2F%2028%20completed-success?style=flat-square)](https://code.42.tech)
+[![Full Progression](https://img.shields.io/badge/Full%20Progression-%F0%9F%93%84%20See%20all%208%20modules-blue?style=flat-square)](./42-CORE.md)
+
+- **Current Module**: 🐍 Object Oriented Programming (`IN PROGRESS`)
+- **Current Projects** *(Layer 4 - Unlocked)*: `Data Quest` · `Code Nexus` · `The Codex`
+- **Upcoming Exam**: *none*
+
+## MS Cyber
+
+ISEN, Pro Soutenance : RF Passive detection, coming soon 2nd trrimester
+
+## Cycle ing. 4 & 5y 
+
+ISEN; all in one year
+
+## MS Réseaux & Telecom
+
+## Maitrise Math & Info
+
+## DUT Info indus
+
+
+<!-- ROOTME:START -->
+
+# Chall
+
+## Root-Me
+
+![Score](https://img.shields.io/badge/Score-185%20pts-blue?style=flat-square) ![Rank](https://img.shields.io/badge/Rank-%2386354-orange?style=flat-square) ![Solved](https://img.shields.io/badge/Challenges-21%20solved-success?style=flat-square)
+
+- **Last solved**: **Points jaunes** (2026-12-19)
+
+<!-- ROOTME:END -->
+
+<!-- CTF:START -->
+
 ## CTF - Favorites
 
 [![Hackropole](https://img.shields.io/badge/Platform-Hackropole%20(FCSC)-0F172A?style=flat-square)](https://hackropole.fr/fr)
@@ -71,7 +89,7 @@ tuNW8Ao=
 
 <!-- CTF:END -->
 
-## Tech Lore & Anecdotes
+# Tech Lore & Anecdotes
 
 <details>
 <summary>🟠 <strong>Sun Microsystems - "We're the dot in .com" (1999–2000)</strong></summary>
