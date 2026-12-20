@@ -5,7 +5,36 @@
 [![GitLab](https://img.shields.io/badge/GitLab-ma--tcha-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white)](https://gitlab.com/ma-tcha)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-ma--tcha-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ma-tcha/)
 
+## PGP / GPG
 
+- **Fingerprint**: `4790 DFB7 00B4 5C4B EEFE 462E 270E 5E66 0F38 0768`
+- **Public Key**: [gpg.asc](./gpg.asc) · [GitHub GPG](https://github.com/matcha-0x2A.gpg)
+
+<details>
+<summary>🔑 <strong>Import & Public Key</strong></summary>
+
+```bash
+curl -sL https://raw.githubusercontent.com/matcha-0x2A/matcha-0x2A/main/gpg.asc | gpg --import
+```
+
+```text
+-----BEGIN PGP PUBLIC KEY BLOCK-----
+
+mDMEayZ2rBYJKwYBBAHaRw8BAQdAj1oncp646Uqf8gET9pjC17vcAl2ipuZRHQLW
+qQeW8h20KW1hdGNoYS0weDJhIDxtYXRjaGEtMHgyYUBvZmZ0aGVmcmFtZS5hcnQ+
+iJkEExYKAEEWIQRHkN+3ALRcS+7+Ri4nDl5mDzgHaAUCayZ2rAIbAwUJA8JnAAUL
+CQgHAgIiAgYVCgkICwIEFgIDAQIeBwIXgAAKCRAnDl5mDzgHaG7zAP9hlKYAcbXu
+2DVe8zINjTwb1FUXn0XDmf+8G025QikADAD+MWWZ7LWjTBCo/emIoEkAlGQ8Z+6Z
+ynnX9Gd0nw9YqQ+4OARrJnasEgorBgEEAZdVAQUBAQdA2h7ZFoIS92cQEFxkBAMR
+3S4FuXvSj7OZ1AMRVoXq2QQDAQgHiH4EGBYKACYWIQRHkN+3ALRcS+7+Ri4nDl5m
+DzgHaAUCayZ2rAIbDAUJA8JnAAAKCRAnDl5mDzgHaGulAQDp6AMHhIqx2/hxzUeu
+9ZCFNk111LYirfn+VWSnbc+jmwD/dcmzBEAWp7Q5GXDT6OGLNibKMlVG8cLMEx4u
+tuNW8Ao=
+=biQf
+-----END PGP PUBLIC KEY BLOCK-----
+```
+
+</details>
 
 ## 42 Common Core
 
