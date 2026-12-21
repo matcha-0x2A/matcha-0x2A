@@ -2,8 +2,6 @@
 
 # 42 Common Core - Full Progression
 
-[![Campus](https://img.shields.io/badge/Campus-Marseille-00BABC?style=flat-square&logo=42&logoColor=white)](https://42.fr)
-
 ---
 
 <details>
