@@ -1,3 +1,4 @@
+
 [![Discord](https://img.shields.io/badge/Discord-ma.tc.ha-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/users/885564866813906956)
 [![Slack](https://img.shields.io/badge/Slack-...-4A154B?style=for-the-badge&logo=slack&logoColor=white)](https://42born2code.slack.com/team/U0CJ1EL91T2)
 [![Matrix](https://img.shields.io/badge/Matrix-@ma--tcha:matrix.org-000000?style=for-the-badge&logo=matrix&logoColor=white)](https://matrix.to/#/@ma-tcha:matrix.org)
@@ -45,11 +46,11 @@ tuNW8Ao=
 [![Campus](https://img.shields.io/badge/Campus-Marseille-00BABC?style=flat-square&logo=42&logoColor=white)](https://42marseille.fr)
 [![Programme](https://img.shields.io/badge/Programme-Common%20Core-purple?style=flat-square)](https://42.fr)
 [![Level](https://img.shields.io/badge/Milestone-4-blue?style=flat-square)](https://intra.42.tech)
-[![Progress](https://img.shields.io/badge/Progress-13%20%2F%2028%20completed-success?style=flat-square)](https://intra.42.tech)
+[![Progress](https://img.shields.io/badge/Progress-14%20%2F%2028%20completed-success?style=flat-square)](https://intra.42.tech)
 [![Full Progression](https://img.shields.io/badge/Full%20Progression-%F0%9F%93%84%20See%20all%208%20modules-blue?style=flat-square)](./42-CORE.md)
 
 - **Current Module**: 🐍 Object Oriented Programming (`IN PROGRESS`)
-- **Current Projects**: `Code Nexus` · `The Codex`
+- **Current Projects**: `The Codex`
 - **Upcoming Exam**: *none*
 
 ## Academic Background
