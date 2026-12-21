@@ -55,8 +55,8 @@ tuNW8Ao=
 
 | Degree | Institution | Notes |
 | :--- | :--- | :--- |
-| **Specialized Master (MS) in Cybersecurity** | ISEN | Thesis defense: *RF Passive Detection* (Q2, upcoming) |
-| **Engineering Degree (Years 4 & 5)** | ISEN | Completed in 1 year (accelerated track) |
+| **Specialized Master (MS) in Cybersecurity** | ISEN Toulon | Thesis defense: *RF Passive Detection* (Q2, upcoming) |
+| **Engineering Degree (Years 4 & 5)** | ISEN Toulon | Completed in 1 year (accelerated track) |
 | **Specialized Master (MS) in Networks & Telecom** | École des Transmissions (Cesson-Sévigné) | - |
 | **Master 1 (Maîtrise) in Mathematics & Computer Science** | Avignon University | - |
 | **DUT in Industrial Computer Science** | Valence University | - |
