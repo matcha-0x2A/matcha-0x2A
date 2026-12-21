@@ -40,11 +40,12 @@ tuNW8Ao=
 
 # Education & Training
 
-## 42 Common Core
+## 42
 
-[![Campus](https://img.shields.io/badge/Campus-Marseille-00BABC?style=flat-square&logo=42&logoColor=white)](https://42.fr)
-[![Level](https://img.shields.io/badge/Milestone-4-blue?style=flat-square)](https://code.42.tech)
-[![Progress](https://img.shields.io/badge/Progress-13%20%2F%2028%20completed-success?style=flat-square)](https://code.42.tech)
+[![Campus](https://img.shields.io/badge/Campus-Marseille-00BABC?style=flat-square&logo=42&logoColor=white)](https://42marseille.fr)
+[![Programme](https://img.shields.io/badge/Common Core-green?style=flat-square)](https://42.fr)
+[![Level](https://img.shields.io/badge/Milestone-4-blue?style=flat-square)](https://intra.42.tech)
+[![Progress](https://img.shields.io/badge/Progress-13%20%2F%2028%20completed-success?style=flat-square)](https://intra.42.tech)
 [![Full Progression](https://img.shields.io/badge/Full%20Progression-%F0%9F%93%84%20See%20all%208%20modules-blue?style=flat-square)](./42-CORE.md)
 
 - **Current Module**: 🐍 Object Oriented Programming (`IN PROGRESS`)
@@ -58,8 +59,8 @@ tuNW8Ao=
 | **Post-Master's Degree (MS) in Cybersecurity** | ISEN Toulon | Thesis defense: *RF Passive Detection* (Q2, upcoming) |
 | **Graduate Engineering Track in Cybersecurity (Years 4 & 5)** | ISEN Toulon | Completed in 1 year (2024-2025, accelerated track); credits applied toward the MS |
 | **Post-Master's Degree (MS) in Networks & Telecommunications** | École des Transmissions, Cesson-Sévigné | - |
-| **Master 1 in Mathematics & Computer Science, Networking Track** | Avignon University | Maîtrise (Bac+4) |
-| **Bachelor's Degree in Mathematics & Computer Science** | Avignon University | Licence (Bac+3) |
+| **Master 1 in Mathematics & Computer Science, Networking Track** | IUP - Avignon University | - |
+| **Bachelor's Degree in Mathematics & Computer Science** | IUP - Avignon University | - |
 | **University Technical Degree (DUT) in Industrial Computer Science** | IUT de Valence (Grenoble Alpes University) | 2-year technical degree (Bac+2) |
 
 
