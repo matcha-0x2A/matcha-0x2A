@@ -56,8 +56,7 @@ tuNW8Ao=
 | Degree | Institution | Notes |
 | :--- | :--- | :--- |
 | **Post-Master's Degree (MS) in Cybersecurity** | ISEN Toulon | Thesis defense: *RF Passive Detection* (Q2, upcoming) |
-| **Graduate Engineering Track in Cybersecurity (Years 4 & 5)** | ISEN Toulon | Completed in 1 year (2024-2025, accelerated track);
-    credits applied toward the MS |
+| **Graduate Engineering Track in Cybersecurity (Years 4 & 5)** | ISEN Toulon | Completed in 1 year (2024-2025, accelerated track); credits applied toward the MS |
 | **Post-Master's Degree (MS) in Networks & Telecommunications** | École des Transmissions, Cesson-Sévigné | - |
 | **Master 1 in Mathematics & Computer Science, Networking Track** | Avignon University | Maîtrise (Bac+4) |
 | **Bachelor's Degree in Mathematics & Computer Science** | Avignon University | Licence (Bac+3) |
