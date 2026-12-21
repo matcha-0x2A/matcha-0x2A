@@ -49,7 +49,7 @@ tuNW8Ao=
 [![Progress](https://img.shields.io/badge/Progress-14%20%2F%2028%20completed-success?style=flat-square)](https://intra.42.tech)
 [![Full Progression](https://img.shields.io/badge/Full%20Progression-%F0%9F%93%84%20See%20all%208%20modules-blue?style=flat-square)](./42-CORE.md)
 
-- **Current Module**: 🐍 Object Oriented Programming (`IN PROGRESS`)
+- **Current Module**: 🐍 `Object Oriented Programming`
 - **Current Projects**: `The Codex`
 - **Upcoming Exam**: *none*
 
