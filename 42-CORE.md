@@ -46,7 +46,7 @@
 | **Common core - CodeCultivation** | Layer 2 | ✅ Completed | 
 | **Common core - Garden Guardian** | Layer 3 | ✅ Completed | 
 | **Common core - Data Archivist** | Layer 4 | ✅ Completed | 
-| **Common core - Data Quest** | Layer 4 | 🔄 Unlocked |
+| **Common core - Data Quest** | Layer 4 | ✅ Completed | 
 | **Common core - Code Nexus** | Layer 4 | 🔄 Unlocked |
 | **Common core - The Codex** | Layer 4 | 🔄 Unlocked |
 | **Common core - DataDeck** | Layer 5 | 🔒 Locked | 
