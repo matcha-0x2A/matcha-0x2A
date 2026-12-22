@@ -1,8 +1,7 @@
 
 [![Discord](https://img.shields.io/badge/Discord-ma.tc.ha-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/users/885564866813906956)
-[![Slack](https://img.shields.io/badge/Slack-...-4A154B?style=for-the-badge&logo=slack&logoColor=white)](https://42born2code.slack.com/team/U0CJ1EL91T2)
+[![Slack](https://img.shields.io/badge/Slack-42beyondthecode-4A154B?style=for-the-badge&logo=slack&logoColor=white)](https://42born2code.slack.com/team/U0CJ1EL91T2)
 [![Matrix](https://img.shields.io/badge/Matrix-@ma--tcha:matrix.org-000000?style=for-the-badge&logo=matrix&logoColor=white)](https://matrix.to/#/@ma-tcha:matrix.org)
-[![Root-Me](https://img.shields.io/badge/Root--Me-ma__tcha%20(1162112)-16A085?style=for-the-badge&logo=rootme&logoColor=white)](https://www.root-me.org/ma_tcha-1162112)
 [![GitLab](https://img.shields.io/badge/GitLab-ma--tcha-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white)](https://gitlab.com/ma-tcha)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-ma--tcha-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ma-tcha/)
 [![Email](https://img.shields.io/badge/Email-matcha--0x2a%40offtheframe.art-10B981?style=for-the-badge)](mailto:matcha-0x2a@offtheframe.art)
@@ -47,7 +46,7 @@ tuNW8Ao=
 
 <img src="./assets/banner-education.svg" width="100%" alt="Education & Training" />
 
-## <a href="https://42marseille.fr"><img src="https://img.shields.io/badge/Marseille-00BABC?style=flat-square&logo=42&logoColor=white" height="28" alt="Campus" /></a> <a href="https://42.fr"><img src="https://img.shields.io/badge/Common%20Core-purple?style=flat-square" height="28" alt="Programme" /></a>
+## [![Campus](https://img.shields.io/badge/Marseille-00BABC?style=for-the-badge&logo=42&logoColor=white)](https://42marseille.fr) [![Programme](https://img.shields.io/badge/Common%20Core-purple?style=for-the-badge)](https://42.fr)
 
 [![Level](https://img.shields.io/badge/Milestone-4-blue?style=flat-square)](https://intra.42.tech)
 [![Progress](https://img.shields.io/badge/Progress-14%20%2F%2028%20completed-success?style=flat-square)](https://intra.42.tech)
@@ -82,7 +81,7 @@ tuNW8Ao=
 
 <!-- ROOTME:START -->
 
-## Root-Me
+## [![Root-Me](https://img.shields.io/badge/Root--Me-ma__tcha%20(1162112)-16A085?style=for-the-badge&logo=rootme&logoColor=white)](https://www.root-me.org/ma_tcha-1162112)
 
 ![Score](https://img.shields.io/badge/Score-205%20pts-blue?style=flat-square) ![Rank](https://img.shields.io/badge/Rank-%2379388-orange?style=flat-square) ![Solved](https://img.shields.io/badge/Challenges-23%20solved-success?style=flat-square)
 
