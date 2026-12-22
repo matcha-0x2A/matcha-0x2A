@@ -8,9 +8,9 @@
 
 **Focus:** Security · Linux / C / Python · Networks & Infra · Cloud / DevSecOps · Hardware & RF · Physical Intrusion & Critical Environments
 
-## // contact &nbsp;[![discord](https://img.shields.io/badge/discord-ma.tc.ha-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/users/885564866813906956) &nbsp;[![slack](https://img.shields.io/badge/slack-42beyondthecode-4A154B?style=for-the-badge&logo=slack&logoColor=white)](https://42born2code.slack.com/team/U0CJ1EL91T2)&nbsp; [![matrix](https://img.shields.io/badge/matrix-@ma--tcha:matrix.org-000000?style=for-the-badge&logo=matrix&logoColor=white)](https://matrix.to/#/@ma-tcha:matrix.org)
+## // contact &nbsp;[![discord](https://img.shields.io/badge/discord-ma.tc.ha-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/users/885564866813906956) [![slack](https://img.shields.io/badge/slack-42beyondthecode-4A154B?style=for-the-badge&logo=slack&logoColor=white)](https://42born2code.slack.com/team/U0CJ1EL91T2) [![matrix](https://img.shields.io/badge/matrix-@ma--tcha:matrix.org-000000?style=for-the-badge&logo=matrix&logoColor=white)](https://matrix.to/#/@ma-tcha:matrix.org)
 ## // code &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[![gitlab](https://img.shields.io/badge/gitlab-ma--tcha-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white)](https://gitlab.com/ma-tcha)
-## // pro &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[![linkedin](https://img.shields.io/badge/linkedin-ma--tcha-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ma-tcha/)&nbsp; [![email](https://img.shields.io/badge/email-matcha--0x2a%40offtheframe.art-10B981?style=for-the-badge)](mailto:matcha-0x2a@offtheframe.art) &nbsp;[![web](https://img.shields.io/badge/web-offtheframe.art%C2%AE-161B22?style=for-the-badge)](https://offtheframe.art)
+## // pro &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[![linkedin](https://img.shields.io/badge/linkedin-ma--tcha-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ma-tcha/) [![email](https://img.shields.io/badge/email-matcha--0x2a%40offtheframe.art-10B981?style=for-the-badge)](mailto:matcha-0x2a@offtheframe.art) [![web](https://img.shields.io/badge/web-offtheframe.art%C2%AE-161B22?style=for-the-badge)](https://offtheframe.art)
 
 <br clear="right" />
 
