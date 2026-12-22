@@ -43,9 +43,10 @@ def format_rootme_section(data: Dict[str, Any], author_id: str) -> str:
     lines: List[str] = [
         ROOTME_START,
         "",
-        f"## [![Root-Me](https://img.shields.io/badge/Root--Me-{nom.replace('_', '__')}%20({author_id})-16A085?style=for-the-badge&logo=rootme&logoColor=white)](https://www.root-me.org/{nom}-{author_id})",
+        "## Root-Me",
         "",
         (
+            f"[![Profile](https://img.shields.io/badge/Profile-{nom.replace('_', '__')}%20({author_id})-16A085?style=flat-square&logo=rootme&logoColor=white)](https://www.root-me.org/{nom}-{author_id}) "
             f"![Score](https://img.shields.io/badge/Score-{score}%20pts-blue?style=flat-square) "
             f"![Rank](https://img.shields.io/badge/Rank-%23{position}-orange?style=flat-square) "
             f"![Solved](https://img.shields.io/badge/Challenges-{nb_solved}%20solved-success?style=flat-square)"
