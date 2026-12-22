@@ -152,7 +152,7 @@ tuNW8Ao=
 - ⭐⭐⭐ **USB Data Analysis** - [ Barb'Hack 2025 - PS5 Pad](https://github.com/matcha-0x2A/writeups/tree/main/barbhack/2025-ps5-pad)
 - ⭐⭐⭐ **Hardware** - [FCSC 2024 - PewPew](https://hackropole.fr/fr/challenges/hardware/fcsc2024-hardware-pewpew/)
 
-### Misc
+## Misc
 - 🔧 **Tool** - [hid-waterfall](https://gitlab.com/ma-tcha/hid-waterfall) - Real-time visual oscilloscope for USB HID reports (DualSense / [Cynthion](https://greatscottgadgets.com/cynthion/))
 - 📖 **Article** - [Full-Cloud CTF Platform: Harem](https://lololekik.com/en/post/full-cloud-ctf-platform-harem)
 
