@@ -1,13 +1,17 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 850 64" width="850" height="64" role="img" aria-label="42 Common Core - Full Progression">
   <defs>
     <linearGradient id="bg-core" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#00BABC" stop-opacity="0.18"/>
-      <stop offset="50%" stop-color="#161B22" stop-opacity="1"/>
-      <stop offset="100%" stop-color="#0D1117" stop-opacity="1"/>
+      <stop offset="0%" stop-color="#0D1117" stop-opacity="0.92"/>
+      <stop offset="45%" stop-color="#0D1117" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#0D1117" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="accent-core" x1="0%" y1="0%" x2="60%" y2="0%">
+      <stop offset="0%" stop-color="#00BABC" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#00BABC" stop-opacity="0"/>
     </linearGradient>
   </defs>
-  <rect x="0.5" y="0.5" width="849" height="63" rx="8" fill="#0D1117"/>
-  <rect x="0.5" y="0.5" width="849" height="63" rx="8" fill="url(#bg-core)" stroke="#30363D" stroke-width="1"/>
+  <rect x="0.5" y="0.5" width="849" height="63" rx="8" fill="url(#bg-core)"/>
+  <rect x="0.5" y="0.5" width="849" height="63" rx="8" fill="url(#accent-core)"/>
   <rect x="10" y="13" width="4" height="38" rx="2" fill="#00BABC"/>
   <g transform="translate(26, 22)" fill="none" stroke="#00BABC" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
     <rect x="2" y="2" width="7" height="7" rx="1"/>

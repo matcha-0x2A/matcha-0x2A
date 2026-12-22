@@ -47,10 +47,8 @@ tuNW8Ao=
 
 <img src="./assets/banner-education.svg" width="100%" alt="Education & Training" />
 
-## 42
+## <a href="https://42marseille.fr"><img src="https://img.shields.io/badge/Marseille-00BABC?style=flat-square&logo=42&logoColor=white" height="28" alt="Campus" /></a> <a href="https://42.fr"><img src="https://img.shields.io/badge/Common%20Core-purple?style=flat-square" height="28" alt="Programme" /></a>
 
-[![Campus](https://img.shields.io/badge/Campus-Marseille-00BABC?style=flat-square&logo=42&logoColor=white)](https://42marseille.fr)
-[![Programme](https://img.shields.io/badge/Programme-Common%20Core-purple?style=flat-square)](https://42.fr)
 [![Level](https://img.shields.io/badge/Milestone-4-blue?style=flat-square)](https://intra.42.tech)
 [![Progress](https://img.shields.io/badge/Progress-14%20%2F%2028%20completed-success?style=flat-square)](https://intra.42.tech)
 [![Full Progression](https://img.shields.io/badge/Full%20Progression-%F0%9F%93%84%20See%20all%208%20modules-blue?style=flat-square)](./42-CORE.md)
@@ -99,8 +97,8 @@ tuNW8Ao=
 [![Barb'hack](https://img.shields.io/badge/Barb%27hack-2025%20%C2%B7%202026-7C3AED?style=flat-square)](https://www.barbhack.fr/)
 [![Hackropole](https://img.shields.io/badge/Platform-Hackropole%20(FCSC)-0F172A?style=flat-square)](https://hackropole.fr/fr)
 
-- ⭐ **Hardware** - [FCSC 2024 - PewPew](https://hackropole.fr/fr/challenges/hardware/fcsc2024-hardware-pewpew/) · [Write-up](https://github.com/matcha-0x2A/writeups/tree/main/hackropole/2024-fcsc-pewpew)
-- ⭐ **Hardware** - [FCSC 2026 - Transport Me Too](https://hackropole.fr/fr/challenges/hardware/fcsc2026-hardware-transport-me-too/) · [Write-up](https://github.com/matcha-0x2A/writeups/tree/main/hackropole/2026-fcsc-transport-me-too)
+- ⭐ **Hardware** - [FCSC 2024 - PewPew](https://hackropole.fr/fr/challenges/hardware/fcsc2024-hardware-pewpew/)
+- ⭐ **Hardware** - [FCSC 2026 - Transport Me Too](https://hackropole.fr/fr/challenges/hardware/fcsc2026-hardware-transport-me-too/)
 - ⭐ **USB Data Analysis** - [2025 - PS5 Pad](https://github.com/matcha-0x2A/writeups/tree/main/barbhack/2025-ps5-pad)
 - ⭐ **Audio Steganography** - [404CTF 2026 - Chifoumi](https://github.com/matcha-0x2A/writeups/tree/main/404ctf/2026-chifoumi)
 - ⭐ **Hardware (CPA)** - [404CTF 2026 - La boîte de Biot [1/2]](https://github.com/matcha-0x2A/writeups/tree/main/404ctf/2026-la-boite-de-biot-part1-2)
@@ -114,6 +112,10 @@ tuNW8Ao=
 <br />
 
 <img src="./assets/banner-lore.svg" width="100%" alt="Tech Lore & Anecdotes" />
+
+<br />
+
+<br />
 
 <details>
 <summary>🟠 <strong>Sun Microsystems - "We're the dot in .com" (1999–2000)</strong></summary>

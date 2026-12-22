@@ -1,13 +1,17 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 850 54" width="850" height="54" role="img" aria-label="Education &amp; Training">
   <defs>
     <linearGradient id="bg-edu" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#00BABC" stop-opacity="0.16"/>
-      <stop offset="45%" stop-color="#161B22" stop-opacity="1"/>
-      <stop offset="100%" stop-color="#0D1117" stop-opacity="1"/>
+      <stop offset="0%" stop-color="#0D1117" stop-opacity="0.92"/>
+      <stop offset="45%" stop-color="#0D1117" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#0D1117" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="accent-edu" x1="0%" y1="0%" x2="60%" y2="0%">
+      <stop offset="0%" stop-color="#00BABC" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#00BABC" stop-opacity="0"/>
     </linearGradient>
   </defs>
-  <rect x="0.5" y="0.5" width="849" height="53" rx="8" fill="#0D1117"/>
-  <rect x="0.5" y="0.5" width="849" height="53" rx="8" fill="url(#bg-edu)" stroke="#30363D" stroke-width="1"/>
+  <rect x="0.5" y="0.5" width="849" height="53" rx="8" fill="url(#bg-edu)"/>
+  <rect x="0.5" y="0.5" width="849" height="53" rx="8" fill="url(#accent-edu)"/>
   <rect x="10" y="11" width="4" height="32" rx="2" fill="#00BABC"/>
   <g transform="translate(26, 17)" fill="none" stroke="#00BABC" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
     <path d="M2 8l8-4 8 4-8 4-8-4z"/>
@@ -15,5 +19,5 @@
     <path d="M18 8v6"/>
   </g>
   <text x="56" y="33" fill="#F0F6FC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" font-weight="700" letter-spacing="0.3">Education &amp; Training</text>
-  <text x="830" y="31" text-anchor="end" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="600">// 42 &amp; ACADEMICS</text>
+  <text x="830" y="31" text-anchor="end" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="600">// UG93ZXJlZCBieSBtYXRjaGEsIHN0aWxsIGxlYXJuaW5nLCBuZXZlciBBRks=</text>
 </svg>
