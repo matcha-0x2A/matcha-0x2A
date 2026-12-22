@@ -18,5 +18,5 @@
     <line x1="11" y1="14" x2="18" y2="14"/>
   </g>
   <text x="56" y="33" fill="#F0F6FC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" font-weight="700" letter-spacing="0.3">Tech Lore &amp; Anecdotes</text>
-  <text x="830" y="31" text-anchor="end" fill="#8B5CF6" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="600">// COMPUTING HISTORY</text>
+  <text x="830" y="31" text-anchor="end" fill="#8B5CF6" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="14" font-weight="600">// COMPUTING HISTORY</text>
 </svg>
