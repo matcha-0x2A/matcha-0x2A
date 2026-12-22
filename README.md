@@ -1,10 +1,21 @@
 
-[![Discord](https://img.shields.io/badge/Discord-ma.tc.ha-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/users/885564866813906956)
-[![Slack](https://img.shields.io/badge/Slack-42beyondthecode-4A154B?style=for-the-badge&logo=slack&logoColor=white)](https://42born2code.slack.com/team/U0CJ1EL91T2)
-[![Matrix](https://img.shields.io/badge/Matrix-@ma--tcha:matrix.org-000000?style=for-the-badge&logo=matrix&logoColor=white)](https://matrix.to/#/@ma-tcha:matrix.org)
-[![GitLab](https://img.shields.io/badge/GitLab-ma--tcha-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white)](https://gitlab.com/ma-tcha)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-ma--tcha-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ma-tcha/)
-[![Email](https://img.shields.io/badge/Email-matcha--0x2a%40offtheframe.art-10B981?style=for-the-badge)](mailto:matcha-0x2a@offtheframe.art)
+[![Discord](https://img.shields.io/badge/Discord-ma.tc.ha-5865F2?style=flat-square&logo=discord&logoColor=white)](https://discord.com/users/885564866813906956) [![Slack](https://img.shields.io/badge/Slack-42beyondthecode-4A154B?style=flat-square&logo=slack&logoColor=white)](https://42born2code.slack.com/team/U0CJ1EL91T2) [![Matrix](https://img.shields.io/badge/Matrix-@ma--tcha:matrix.org-000000?style=flat-square&logo=matrix&logoColor=white)](https://matrix.to/#/@ma-tcha:matrix.org) [![GitLab](https://img.shields.io/badge/GitLab-ma--tcha-FC6D26?style=flat-square&logo=gitlab&logoColor=white)](https://gitlab.com/ma-tcha) [![LinkedIn](https://img.shields.io/badge/LinkedIn-ma--tcha-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ma-tcha/) [![Email](https://img.shields.io/badge/Email-matcha--0x2a%40offtheframe.art-10B981?style=flat-square)](mailto:matcha-0x2a@offtheframe.art)
+
+<br />
+
+<p align="center">
+  <a href="https://discord.com/users/885564866813906956"><img src="https://img.shields.io/badge/Discord-ma.tc.ha-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <a href="https://42born2code.slack.com/team/U0CJ1EL91T2"><img src="https://img.shields.io/badge/Slack-42beyondthecode-4A154B?style=for-the-badge&logo=slack&logoColor=white" alt="Slack" /></a>
+  <a href="https://matrix.to/#/@ma-tcha:matrix.org"><img src="https://img.shields.io/badge/Matrix-@ma--tcha:matrix.org-000000?style=for-the-badge&logo=matrix&logoColor=white" alt="Matrix" /></a>
+  <br />
+  <a href="https://gitlab.com/ma-tcha"><img src="https://img.shields.io/badge/GitLab-ma--tcha-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white" alt="GitLab" /></a>
+  <a href="https://www.linkedin.com/in/ma-tcha/"><img src="https://img.shields.io/badge/LinkedIn-ma--tcha-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:matcha-0x2a@offtheframe.art"><img src="https://img.shields.io/badge/Email-matcha--0x2a%40offtheframe.art-10B981?style=for-the-badge" alt="Email" /></a>
+</p>
+
+<br />
+
+[Discord (`ma.tc.ha`)](https://discord.com/users/885564866813906956) · [Slack (`42beyondthecode`)](https://42born2code.slack.com/team/U0CJ1EL91T2) · [Matrix (`@ma-tcha:matrix.org`)](https://matrix.to/#/@ma-tcha:matrix.org) · [GitLab (`ma-tcha`)](https://gitlab.com/ma-tcha) · [LinkedIn (`ma-tcha`)](https://www.linkedin.com/in/ma-tcha/) · [Email (`matcha-0x2a@offtheframe.art`)](mailto:matcha-0x2a@offtheframe.art)
 <br />
 
 <br />
