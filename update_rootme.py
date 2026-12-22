@@ -43,7 +43,6 @@ def format_rootme_section(data: Dict[str, Any], author_id: str) -> str:
     lines: List[str] = [
         ROOTME_START,
         "",
-        "## Root-Me",
         "",
         (
             f"![Root-Me](https://img.shields.io/badge/Root--Me-ma__tcha%20(1162112)-16A085?style=flat-square) "
