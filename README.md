@@ -12,7 +12,7 @@
 
 <table>
   <tr>
-    <td><strong>// contact</strong></td>
+    <td><strong>//&nbsp;contact</strong></td>
     <td>
       <a href="https://discord.com/users/885564866813906956"><img src="https://img.shields.io/badge/discord-ma.tc.ha-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="discord" /></a>
       <a href="https://42born2code.slack.com/team/U0CJ1EL91T2"><img src="https://img.shields.io/badge/slack-42beyondthecode-4A154B?style=for-the-badge&logo=slack&logoColor=white" alt="slack" /></a>
@@ -20,13 +20,13 @@
     </td>
   </tr>
   <tr>
-    <td><strong>// code</strong></td>
+    <td><strong>//&nbsp;code</strong></td>
     <td>
       <a href="https://gitlab.com/ma-tcha"><img src="https://img.shields.io/badge/gitlab-ma--tcha-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white" alt="gitlab" /></a>
     </td>
   </tr>
   <tr>
-    <td><strong>// pro</strong></td>
+    <td><strong>//&nbsp;pro</strong></td>
     <td>
       <a href="https://www.linkedin.com/in/ma-tcha/"><img src="https://img.shields.io/badge/linkedin-ma--tcha-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="linkedin" /></a>
       <a href="mailto:matcha-0x2a@offtheframe.art"><img src="https://img.shields.io/badge/email-matcha--0x2a%40offtheframe.art-10B981?style=for-the-badge" alt="email" /></a>
