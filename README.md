@@ -137,8 +137,9 @@ tuNW8Ao=
 ## CTF & Write-ups
 
 [![leHACK](https://img.shields.io/badge/leHACK-2026-DC2626?style=flat-square)](https://lehack.org/)
-[![Hack'In](https://img.shields.io/badge/Hack%27In-2025%20%C2%B7%202026-0284C7?style=flat-square)](https://hackin.fr/)
-[![Barb'hack](https://img.shields.io/badge/Barb%27hack-2025%20%C2%B7%202026-7C3AED?style=flat-square)](https://www.barbhack.fr/)
+[![Hack'In](https://img.shields.io/badge/Hack%27In-2026%20%C2%B7%202025-0284C7?style=flat-square)](https://hackin.fr/)
+[![Barb'hack](https://img.shields.io/badge/Barb%27hack-2026%20%C2%B7%20202R-7C3AED?style=flat-square)](https://www.barbhack.fr/)
+[![Cyber On Board'hack](https://img.shields.io/badge/Cyber%20On%20Board-2026%202025%20%C2%B7%20202R-7C3AFF?style=flat-square)](https://www.cyberonboard.org/fr)
 [![Hackropole](https://img.shields.io/badge/Platform-Hackropole%20(FCSC)-0F172A?style=flat-square)](https://hackropole.fr/fr)
 
 ### 2026
