@@ -6,8 +6,11 @@
 [![GitLab](https://img.shields.io/badge/GitLab-ma--tcha-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white)](https://gitlab.com/ma-tcha)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-ma--tcha-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ma-tcha/)
 [![Email](https://img.shields.io/badge/Email-matcha--0x2a%40offtheframe.art-10B981?style=for-the-badge)](mailto:matcha-0x2a@offtheframe.art)
+<br />
 
-## PGP / GPG
+<br />
+
+<img src="./assets/banner-pgp.svg" width="100%" alt="PGP / GPG" />
 
 - **Fingerprint**: `4790 DFB7 00B4 5C4B EEFE 462E 270E 5E66 0F38 0768`
 - **UID**: `matcha-0x2a <matcha-0x2a@offtheframe.art>`
@@ -38,8 +41,11 @@ tuNW8Ao=
 ```
 
 </details>
+<br />
 
-# Education & Training
+<br />
+
+<img src="./assets/banner-education.svg" width="100%" alt="Education & Training" />
 
 ## 42
 
@@ -70,8 +76,11 @@ tuNW8Ao=
 | **Bachelor's Degree in Mathematics & Computer Science** | IUP - Avignon University | - |
 | **University Technical Degree (DUT) in Industrial Computer Science** | IUT de Valence - Grenoble Alpes University | 2-year technical degree (Bac+2) |
 
-</details>
+</details><br />
 
+<br />
+
+<img src="./assets/banner-security.svg" width="100%" alt="Security & CTF" />
 
 <!-- ROOTME:START -->
 
@@ -83,18 +92,28 @@ tuNW8Ao=
 
 <!-- ROOTME:END -->
 
-<!-- CTF:START -->
+## CTF & Write-ups
 
-## CTF - Favorites
-
+[![leHACK](https://img.shields.io/badge/leHACK-2026-DC2626?style=flat-square)](https://lehack.org/)
+[![Hack'In](https://img.shields.io/badge/Hack%27In-2025%20%C2%B7%202026-0284C7?style=flat-square)](https://hackin.fr/)
+[![Barb'hack](https://img.shields.io/badge/Barb%27hack-2025%20%C2%B7%202026-7C3AED?style=flat-square)](https://www.barbhack.fr/)
 [![Hackropole](https://img.shields.io/badge/Platform-Hackropole%20(FCSC)-0F172A?style=flat-square)](https://hackropole.fr/fr)
 
-- **Hardware** - [FCSC 2024 - PewPew](https://hackropole.fr/fr/challenges/hardware/fcsc2024-hardware-pewpew/)
-- **Hardware** - [FCSC 2026 - Transport Me Too](https://hackropole.fr/fr/challenges/hardware/fcsc2026-hardware-transport-me-too/)
+- ⭐ **Hardware** - [FCSC 2024 - PewPew](https://hackropole.fr/fr/challenges/hardware/fcsc2024-hardware-pewpew/) · [Write-up](https://github.com/matcha-0x2A/writeups/tree/main/hackropole/2024-fcsc-pewpew)
+- ⭐ **Hardware** - [FCSC 2026 - Transport Me Too](https://hackropole.fr/fr/challenges/hardware/fcsc2026-hardware-transport-me-too/) · [Write-up](https://github.com/matcha-0x2A/writeups/tree/main/hackropole/2026-fcsc-transport-me-too)
+- ⭐ **USB Data Analysis** - [2025 - PS5 Pad](https://github.com/matcha-0x2A/writeups/tree/main/barbhack/2025-ps5-pad)
+- ⭐ **Audio Steganography** - [404CTF 2026 - Chifoumi](https://github.com/matcha-0x2A/writeups/tree/main/404ctf/2026-chifoumi)
+- ⭐ **Hardware (CPA)** - [404CTF 2026 - La boîte de Biot [1/2]](https://github.com/matcha-0x2A/writeups/tree/main/404ctf/2026-la-boite-de-biot-part1-2)
+- ⭐ **Hardware (CPA)** - [404CTF 2026 - La boîte de Biot [2/2]](https://github.com/matcha-0x2A/writeups/tree/main/404ctf/2026-la-boite-de-biot-part2-2)
+- 🛠️ **Author · Barb'hack** - [2026 - Capsule](https://github.com/matcha-0x2A/writeups/tree/main/barbhack/2026-capsule)
+- 🔧 **Tool** - [hid-waterfall](https://gitlab.com/ma-tcha/hid-waterfall) - Real-time visual oscilloscope for USB HID reports (DualSense / [Cynthion](https://greatscottgadgets.com/cynthion/))
+- 📖 **Article** - [Full-Cloud CTF Platform: Harem](https://lololekik.com/en/post/full-cloud-ctf-platform-harem)
 
-<!-- CTF:END -->
+<br />
 
-# Tech Lore & Anecdotes
+<br />
+
+<img src="./assets/banner-lore.svg" width="100%" alt="Tech Lore & Anecdotes" />
 
 <details>
 <summary>🟠 <strong>Sun Microsystems - "We're the dot in .com" (1999–2000)</strong></summary>
@@ -113,7 +132,7 @@ Iconic B2B campaign (Lowe & Partners) positioning Solaris, SPARC, Java, and Ente
     <img src="./assets/sun-dot-window-cow-1999.jpg" width="180" alt="The Dot as a Window (1999) - Cow .com" />
   </a>
 </p>
-<p align="center">though
+<p align="center">
   <sub><em>Click an ad to view full resolution</em></sub>
 </p>
 
