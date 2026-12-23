@@ -130,7 +130,9 @@ tuNW8Ao=
 ## Root-Me
 
 <!-- ROOTME:START -->
-![Root-Me](https://img.shields.io/badge/Root--Me-ma__tcha%20(1162112)-16A085?style=flat-square) ![Score](https://img.shields.io/badge/Score-205%20pts-blue?style=flat-square) ![Rank](https://img.shields.io/badge/Rank-%2379410-orange?style=flat-square) ![Solved](https://img.shields.io/badge/Challenges-23%20solved-success?style=flat-square)
+
+*a new beginning - 122026*
+![Root-Me](https://img.shields.io/badge/Root--Me-ma__tcha%20(1162112)-16A085?style=flat-square) ![Score](https://img.shields.io/badge/Score-205%20pts-blue?style=flat-square) ![Rank](https://img.shields.io/badge/Rank-%2379421-orange?style=flat-square) ![Solved](https://img.shields.io/badge/Challenges-23%20solved-success?style=flat-square)
 
 - **Last solved**: **ELF x64 - Basic heap overflow** (2026-12-20)
 
