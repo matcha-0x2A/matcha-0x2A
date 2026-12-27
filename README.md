@@ -26,6 +26,11 @@
     <td>
       <a href="https://github.com/matcha-0x2A"><img src="https://img.shields.io/badge/GitHub-matcha--0x2A-181717?style=for-the-badge&logo=github&logoColor=white" alt="github" /></a>
       <a href="https://gitlab.com/ma-tcha"><img src="https://img.shields.io/badge/gitlab-ma--tcha-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white" alt="gitlab" /></a>
+    </td>
+  </tr>
+  <tr>
+    <td><strong>//&nbsp;cyber</strong></td>
+    <td>
       <a href="https://www.root-me.org/ma_tcha-1162112"><img src="https://img.shields.io/badge/Root--Me-ma__tcha%20(1162112)-16A085?style=for-the-badge&logo=rootme&logoColor=white" alt="root-me" /></a>
     </td>
   </tr>
