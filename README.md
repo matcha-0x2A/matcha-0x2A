@@ -2,6 +2,8 @@
 
 
 ## // utopia - reason rules all
+
+> **OpSec by Design · No face, no civil name. Ideas speak. Drive does the rest.**
 <img align="right" width="260" src="./assets/another-world.jpg" alt="Another World" />
 
 *Dropped into an unfamiliar world where the rules have to be decoded in real time, I dissect complex systems, adapt fast, and turn obstacles into leverage. Different wiring, sharp eye for detail, and hyper-focus on what looks unsolvable - doing only what I love, all in.*
