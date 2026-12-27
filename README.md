@@ -34,6 +34,7 @@
       <a href="https://www.linkedin.com/in/ma-tcha/"><img src="https://img.shields.io/badge/linkedin-ma--tcha-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="linkedin" /></a>
       <a href="mailto:matcha-0x2a@offtheframe.art"><img src="https://img.shields.io/badge/email-matcha--0x2a%40offtheframe.art-10B981?style=for-the-badge" alt="email" /></a>
       <a href="https://offtheframe.art"><img src="https://img.shields.io/badge/web-offtheframe.art%C2%AE-161B22?style=for-the-badge" alt="web" /></a>
+      <a href="https://offtheframe.art/cv.pdf"><img src="https://img.shields.io/badge/CV-offtheframe.art%2Fcv.pdf-34D399?style=for-the-badge" alt="cv" /></a>
     </td>
   </tr>
 </table>
