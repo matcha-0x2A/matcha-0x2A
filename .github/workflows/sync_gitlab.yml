@@ -1,0 +1,35 @@
+name: Sync Profile to GitLab
+
+on:
+  push:
+    branches:
+      - main
+    paths-ignore:
+      - ".github/**"
+  schedule:
+    - cron: '10 7 * * *'
+  workflow_dispatch:
+
+jobs:
+  sync-gitlab:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Mirror to GitLab (excluding .github)
+        env:
+          GITLAB_SYNC_TOKEN: ${{ secrets.GITLAB_SYNC_TOKEN }}
+        run: |
+          git clone --depth 1 "https://oauth2:${GITLAB_SYNC_TOKEN}@gitlab.com/ma-tcha/ma-tcha.git" /tmp/gl-repo
+          rsync -av --delete --exclude='.git' --exclude='.github' ./ /tmp/gl-repo/
+          cd /tmp/gl-repo
+          git config user.name "matcha-0x2A"
+          git config user.email "matcha-0x2a@offtheframe.art"
+          git add -A
+          if [ -n "$(git status --porcelain)" ]; then
+            git commit -m "chore(sync): mirror profile README and assets from GitHub"
+            git push origin main
+          else
+            echo "Already in sync."
+          fi
