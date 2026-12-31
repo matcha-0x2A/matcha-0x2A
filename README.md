@@ -142,7 +142,7 @@ tuNW8Ao=
 
 *a new beginning - 122026*
 
-[![Root-Me](https://img.shields.io/badge/Root--Me-ma__tcha%20(1162112)-16A085?style=flat-square&logo=rootme&logoColor=white)](https://www.root-me.org/ma_tcha-1162112) ![Score](https://img.shields.io/badge/Score-205%20pts-blue?style=flat-square) ![Rank](https://img.shields.io/badge/Rank-%2379494-orange?style=flat-square) ![Solved](https://img.shields.io/badge/Challenges-23%20solved-success?style=flat-square)
+[![Root-Me](https://img.shields.io/badge/Root--Me-ma__tcha%20(1162112)-16A085?style=flat-square&logo=rootme&logoColor=white)](https://www.root-me.org/ma_tcha-1162112) ![Score](https://img.shields.io/badge/Score-205%20pts-blue?style=flat-square) ![Rank](https://img.shields.io/badge/Rank-%2379505-orange?style=flat-square) ![Solved](https://img.shields.io/badge/Challenges-23%20solved-success?style=flat-square)
 
 - **Last solved**: **ELF x64 - Basic heap overflow** (2026-12-20)
 
