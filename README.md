@@ -53,9 +53,12 @@
 <br />
 
 
-**RF Passive Detection** · *ISEN Toulon (MS Cybersecurity)* · `H1 2027 (upcoming)`
+**[RF Passive Detection (APIARY)](https://offtheframe.art/apiary)** · *ISEN Toulon (MS Cybersecurity)* · `H1 2027 (upcoming)`
 
 Passive capture and analysis of radio-frequency emissions for security monitoring and threat detection without active probing.
+
+- **Pre-trailer & Overview**: [offtheframe.art/apiary](https://offtheframe.art/apiary)
+- **Lab & Research**: [offtheframe.art/#lab](https://offtheframe.art/#lab)
 
 <br />
 
