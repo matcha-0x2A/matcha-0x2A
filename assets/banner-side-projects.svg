@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 850 54" width="850" height="54" role="img" aria-label="Side Projects">
+  <defs>
+    <linearGradient id="bg-side" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0D1117" stop-opacity="0.92"/>
+      <stop offset="35%" stop-color="#0D1117" stop-opacity="0.6"/>
+      <stop offset="62%" stop-color="#0D1117" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="accent-side" x1="0%" y1="0%" x2="60%" y2="0%">
+      <stop offset="0%" stop-color="#F43F5E" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#F43F5E" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect x="0.5" y="0.5" width="849" height="53" rx="8" fill="url(#bg-side)"/>
+  <rect x="0.5" y="0.5" width="849" height="53" rx="8" fill="url(#accent-side)"/>
+  <rect x="10" y="11" width="4" height="32" rx="2" fill="#F43F5E"/>
+  <g transform="translate(26, 17)" fill="none" stroke="#F43F5E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="3" y="4" width="14" height="12" rx="2"/>
+    <path d="M7 8l2 2-2 2"/>
+    <path d="M11 12h3"/>
+  </g>
+  <text x="56" y="33" fill="#F0F6FC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" font-weight="700" letter-spacing="0.3">Side Projects</text>
+  <text x="830" y="31" text-anchor="end" fill="#F43F5E" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="14" font-weight="600">// ADHD STYLE</text>
+</svg>
