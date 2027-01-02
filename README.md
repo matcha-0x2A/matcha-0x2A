@@ -66,7 +66,7 @@ Passive capture and analysis of radio-frequency emissions for security monitorin
 
 <br />
 
-- 🔧 **[in.tools](https://matcha-0x2A.github.io/in.tools/)** - Client-side LinkedIn X-Ray, Google Dork builder & OSINT cross-search workbench
+- <img src="./assets/in-icon.svg" width="15" height="15" alt="in" /> **[in.tools](https://matcha-0x2A.github.io/in.tools/)** - Client-side LinkedIn X-Ray, Google Dork builder & OSINT cross-search workbench
 - 📡 **[garmin-vhf](https://github.com/matcha-0x2A/garmin-vhf)** - HackRF & Android (GrapheneOS) VHF receiver, demodulator, and OSM tracker for Garmin France/EU GPS dog collars (155.600 / 162.250 MHz)
 - 📟 **[tagtinker-cardputer-zero](https://github.com/matcha-0x2A/tagtinker-cardputer-zero)** - 100% native Linux C11 port of TagTinker for M5Stack Cardputer Zero (BCM2837 PWM0+DMA IR + 320x170 LCD UI)
 
