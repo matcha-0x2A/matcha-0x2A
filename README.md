@@ -31,7 +31,7 @@
   <tr>
     <td><strong>//&nbsp;cyber</strong></td>
     <td>
-      <a href="https://www.root-me.org/ma_tcha-1162112"><img src="https://img.shields.io/badge/Root--Me-ma__tcha%20(1162112)-16A085?style=for-the-badge&logo=rootme&logoColor=white" alt="root-me" /></a>
+      <a href="https://www.root-me.org/ma_tcha-1162112"><img src="https://img.shields.io/badge/Root--Me-ma__tcha%20(1162112)-0F766E?style=for-the-badge&logo=rootme&logoColor=white" alt="root-me" /></a>
     </td>
   </tr>
   <tr>
@@ -155,7 +155,7 @@ tuNW8Ao=
 
 *a new beginning - 122026*
 
-[![Root-Me](https://img.shields.io/badge/Root--Me-ma__tcha%20(1162112)-16A085?style=flat-square&logo=rootme&logoColor=white)](https://www.root-me.org/ma_tcha-1162112) ![Score](https://img.shields.io/badge/Score-205%20pts-blue?style=flat-square) ![Rank](https://img.shields.io/badge/Rank-%2379524-orange?style=flat-square) ![Solved](https://img.shields.io/badge/Challenges-23%20solved-success?style=flat-square)
+[![Root-Me](https://img.shields.io/badge/Root--Me-ma__tcha%20(1162112)-0F766E?style=flat-square&logo=rootme&logoColor=white)](https://www.root-me.org/ma_tcha-1162112) ![Score](https://img.shields.io/badge/Score-205%20pts-D97706?style=flat-square) ![Rank](https://img.shields.io/badge/Rank-%2379524-B45309?style=flat-square) ![Solved](https://img.shields.io/badge/Challenges-23%20solved-059669?style=flat-square)
 
 - **Last solved**: **ELF x64 - Basic heap overflow** (2026-12-20)
 
@@ -163,11 +163,11 @@ tuNW8Ao=
 
 ## CTF & Write-ups
 
-[![leHACK](https://img.shields.io/badge/leHACK-2026-DC2626?style=flat-square)](https://lehack.org/)
-[![Hack'In](https://img.shields.io/badge/Hack%27In-2026%20%C2%B7%202025-CC0066?style=flat-square)](https://hackin.fr/)
-[![Barb'hack](https://img.shields.io/badge/Barb%27hack-2026%20%C2%B7%202025-FF8000?style=flat-square)](https://www.barbhack.fr/)
-[![Cyber On Board'hack](https://img.shields.io/badge/Cyber%20On%20Board-2026%20%C2%B7%202025-77D3BD?style=flat-square)](https://www.cyberonboard.org/fr)
-[![Hackropole](https://img.shields.io/badge/Platform-Hackropole%20(FCSC)-0F172A?style=flat-square)](https://hackropole.fr/fr)
+[![leHACK](https://img.shields.io/badge/leHACK-2026-B91C1C?style=flat-square)](https://lehack.org/)
+[![Hack'In](https://img.shields.io/badge/Hack%27In-2026%20%C2%B7%202025-9D174D?style=flat-square)](https://hackin.fr/)
+[![Barb'hack](https://img.shields.io/badge/Barb%27hack-2026%20%C2%B7%202025-D97706?style=flat-square)](https://www.barbhack.fr/)
+[![Cyber On Board'hack](https://img.shields.io/badge/Cyber%20On%20Board-2026%20%C2%B7%202025-0F766E?style=flat-square)](https://www.cyberonboard.org/fr)
+[![Hackropole](https://img.shields.io/badge/Platform-Hackropole%20(FCSC)-1E293B?style=flat-square)](https://hackropole.fr/fr)
 
 ### 2026
 - 🛠️ **Author · Barb'hack** - [2026 - Capsule](https://github.com/matcha-0x2A/writeups/tree/main/barbhack/2026-capsule)
